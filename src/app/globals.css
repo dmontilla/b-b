@@ -1,0 +1,57 @@
+:root {
+  --primary: #012857;
+  --secondary: #b1ddcc;
+}
+
+
+body {
+  min-height: 100vh;
+  max-width: 100vw;
+  font-family: "Articulat CF", sans-serif;
+}
+
+h2 {
+  font-family: "Articulat CF Medium", sans-serif;
+}
+
+h3 {
+  font-family: "Articulat CF", sans-serif;
+}
+
+p {
+  font-family: "Articulat CF", sans-serif;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@font-face {
+  font-family: "Articulat CF";
+  src: url("/fonts/ArticulatCF/ArticulatCF-Light.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Articulat CF";
+  src: url("/fonts/ArticulatCF/ArticulatCF-Normal.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Articulat CF Medium";
+  src: url("/fonts/ArticulatCF/ArticulatCF-Medium.otf") format("opentype");
+}
+
+div:has(> div.leaflet-popup-content) {
+  background: transparent;
+  box-shadow: none;
+}
+
+div:has(> div.leaflet-popup-tip) {
+  display: none;
+}

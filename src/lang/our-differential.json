@@ -1,0 +1,216 @@
+{
+  "es": {
+    "certifications": {
+      "title": "Certificaciones B&B",
+      "items": [
+        {
+          "title": "ISO 9001",
+          "subtitle": "Gestión de la Calidad",
+          "content": "Establece los requisitos para un sistema de gestión de calidad enfocado en mejorar procesos y satisfacer al cliente.",
+          "buttonMas": "Leer más",
+          "buttonMenos": "Leer Menos",
+          "file": "/Política_de_Calidad.pdf",
+          "seeCert": "VER POLITICA"
+        },
+        {
+          "title": "ISO 27001",
+          "subtitle": "Seguridad de la Información",
+          "content": "Define un marco para gestionar la seguridad de la información, protegiendo datos confidenciales de accesos no autorizados.",
+          "buttonMas": "Leer más",
+          "buttonMenos": "Leer Menos",
+          "file": "/Política_de_Seguridad_de_la_información.pdf",
+          "seeCert": "VER POLITICA"
+        },
+        {
+          "title": "ISO 37001",
+          "subtitle": "Gestión Antisoborno",
+          "content": "Proporciona medidas para detectar y prevenir actos de soborno, promoviendo la transparencia dentro de las organizaciones",
+          "buttonMas": "Leer más",
+          "buttonMenos": "Leer Menos",
+          "file": "/Politica_Antisoborno.pdf",
+          "seeCert": "VER POLITICA"
+        }
+      ]
+    },
+    "infrastructure": {
+      "title": "Infraestructura & Tecnología",
+      "cards": [
+        {
+          "title": "Disaster Recovery Plan",
+          "text": "B&B cuenta con un Disaster Recovery Plan, contemplado para eventos inesperados que impidan el normal funcionamiento de los sistemas o que pongan a riesgo la información, como ser la rotura de una parte vital del servidor (placa principal y sus componentes o fuente de alimentación). En estos casos se utilizaría el servidor de soporte para la ejecución de los sistemas hasta el recambio de las partes dafiadas y la puesta en línea del Servidor principal. Ante la falla de alguno de sus discos, no se impediría el normal funcionamiento ya que los mismos se encuentran en un Array redundante a prueba de fallos.",
+          "buttonMas": "Leer más",
+          "buttonMenos": "Leer Menos"
+
+        },
+        {
+          "title": "Mantenimiento y Soporte",
+          "text": "B&B cuenta con personal capacitado e idóneo para dar soporte, para identificar y solucionar problemas tecnológicos tanto de software como de hardware. El mantenimiento y soporte de los sistemas se lleva a cabo por un responsable de sistemas, miembro de B&B, el cual se ocupa del mantenimiento preventivo y correctivo, como asi también de brindar soporte permanente a los usuarios y monitoreo 7 x 24 de todo el sistema ya sea localmente o en forma remota.",
+          "buttonMas": "Leer más",
+          "buttonMenos": "Leer Menos"
+
+        }
+      ],
+      "datacenters": {
+        "title": "DataCenters Propios",
+        "items": ["Secundario (Casa Central)", "Principal (Private Cloud)"]
+      },
+      "systems": {
+        "title": "Sistemas de Gestión Propios",
+        "items": [
+          "Temporales; Reintegros; Garantías; Auditoría; Pre-despacho; Administración - DNRPA - LNA"
+        ]
+      }
+    },
+    "feedback": {
+      "title": "Tu opinión es clave para seguir mejorando.",
+      "text": "Si necesitás expresar una queja o realizar un reclamo, podés hacerlo desde aquí. Apostamos a la mejora continua y al compromiso con cada cliente",
+      "button": "ACCEDÉ AL FORMULARIO",
+       "link": "https://forms.office.com/pages/responsepage.aspx?id=uIafoXwaVk2vvhSuw72gEsA0d20xe25FlPuzDc_muUdUOE05VTUyV0Q0OE9PMTRYWlpZU1lFTlhZNiQlQCN0PWcu&route=shorturl"
+    }
+  },
+  "en": {
+    "certifications": {
+      "title": "B&B Certifications",
+      "items": [
+        {
+          "title": "ISO 9001",
+          "subtitle": "Quality Management",
+          "content": "Establishes requirements for a quality management system focused on improving processes and customer satisfaction.",
+          "buttonMas": "Read more",
+          "buttonMenos": "Read less",
+          "file": "/Política_de_Calidad.pdf",
+          "seeCert": "VIEW POLICY"
+        },
+        {
+          "title": "ISO 27001",
+          "subtitle": "Information Security",
+          "content": "Defines a framework for managing information security, protecting sensitive data from unauthorized access.",
+          "buttonMas": "Read more",
+          "buttonMenos": "Read less",
+          "file": "/Política_de_Seguridad_de_la_información.pdf",
+          "seeCert": "VIEW POLICY"
+        },
+        {
+          "title": "ISO 37001",
+          "subtitle": "Anti-Bribery Management",
+          "content": "Provides measures to detect and prevent bribery, promoting transparency within organizations.",
+          "buttonMas": "Read more",
+          "buttonMenos": "Read less",
+          "file": "/Politica_Antisoborno.pdf",
+          "seeCert": "VIEW POLICY"
+        }
+      ]
+    },
+    "infrastructure": {
+      "title": "Infrastructure & Technology",
+      "cards": [
+        {
+          "title": "Disaster Recovery Plan",
+          "text": "B&B has a Disaster Recovery Plan in place to cover unexpected events that may disrupt normal system operations or compromise information...",
+          "buttonMas": "Read more",
+          "buttonMenos": "Read less"
+
+        },
+        {
+          "title": "Maintenance & Support",
+          "text": "B&B has qualified and skilled personnel to provide support and solve both software and hardware technological issues...",
+          "buttonMas": "Read more",
+          "buttonMenos": "Read less"
+        }
+      ],
+      "datacenters": {
+        "title": "In-House DataCenters",
+        "items": ["Secondary (Headquarters)", "Primary (Private Cloud)"]
+      },
+      "systems": {
+        "title": "In-House Management Systems",
+        "items": [
+          "Temporary",
+          "Reimbursements",
+          "Warranties",
+          "Auditing",
+          "Pre-dispatch",
+          "Administration - DNRPA - LNA"
+        ]
+      }
+    },
+    "feedback": {
+      "title": "Your opinion is key to keep improving.",
+      "text": "If you need to submit a complaint or give feedback, you can do so here. We are committed to continuous improvement and customer satisfaction.",
+      "button": "GO TO THE FORM",
+      "link": "https://forms.office.com/pages/responsepage.aspx?id=uIafoXwaVk2vvhSuw72gEsA0d20xe25FlPuzDc_muUdUOE05VTUyV0Q0OE9PMTRYWlpZU1lFTlhZNiQlQCN0PWcu&route=shorturl"
+    }
+  },
+  "por": {
+    "certifications": {
+      "title": "Certificações B&B",
+      "items": [
+        {
+          "title": "ISO 9001",
+          "subtitle": "Gestão da Qualidade",
+          "content": "Estabelece requisitos para um sistema de gestão da qualidade focado na melhoria de processos e satisfação do cliente.",
+          "buttonMas": "Leia mais",
+          "buttonMenos": "Leia menos",
+          "file": "/Política_de_Calidad.pdf",
+          "seeCert": "VER POLITICA"
+        },
+        {
+          "title": "ISO 27001",
+          "subtitle": "Segurança da Informação",
+          "content": "Define um framework para gerenciar a segurança da informação, protegendo dados sensíveis contra acessos não autorizados.",
+          "buttonMas": "Leia mais",
+          "buttonMenos": "Leia menos",
+          "file": "/Política_de_Seguridad_de_la_información.pdf",
+          "seeCert": "VER POLITICA"
+        },
+        {
+          "title": "ISO 37001",
+          "subtitle": "Gestão Antissuborno",
+          "content": "Fornece medidas para detectar e prevenir atos de suborno, promovendo a transparência dentro das organizações.",
+          "buttonMas": "Leia mais",
+          "buttonMenos": "Leia menos",
+          "file": "/Politica_Antisoborno.pdf",
+          "seeCert": "VER POLITICA"
+        }
+      ]
+    },
+    "infrastructure": {
+      "title": "Infraestrutura & Tecnologia",
+      "cards": [
+        {
+          "title": "Plano de Recuperação de Desastres",
+          "text": "A B&B possui um plano de recuperação de desastres para eventos inesperados que possam afetar o funcionamento normal dos sistemas ou colocar em risco as informações...",
+          "buttonMas": "Leia mais",
+          "buttonMenos": "Leia menos"
+        },
+        {
+          "title": "Manutenção e Suporte",
+          "text": "A B&B possui pessoal qualificado e capacitado para fornecer suporte e resolver problemas tecnológicos tanto de software quanto de hardware...",
+          "buttonMas": "Leia mais",
+          "buttonMenos": "Leia menos"
+        }
+      ],
+      "datacenters": {
+        "title": "DataCenters Próprios",
+        "items": ["Secundário (Sede)", "Principal (Private Cloud)"]
+      },
+      "systems": {
+        "title": "Sistemas de Gestão Próprios",
+        "items": [
+          "Temporários",
+          "Reembolsos",
+          "Garantias",
+          "Auditoria",
+          "Pré-despacho",
+          "Administração - DNRPA - LNA"
+        ]
+      }
+    },
+    "feedback": {
+      "title": "Sua opinião é fundamental para continuar melhorando.",
+      "text": "Se você precisa fazer uma reclamação ou dar um feedback, pode fazê-lo por aqui. Apostamos na melhoria contínua e no compromisso com cada cliente.",
+      "button": "ACESSE O FORMULÁRIO",
+      "link": "https://forms.office.com/pages/responsepage.aspx?id=uIafoXwaVk2vvhSuw72gEsA0d20xe25FlPuzDc_muUdUOE05VTUyV0Q0OE9PMTRYWlpZU1lFTlhZNiQlQCN0PWcu&route=shorturl"
+    }
+  }
+}

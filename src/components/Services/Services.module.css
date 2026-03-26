@@ -1,0 +1,381 @@
+.background {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+  border-radius: 20px;
+  background: #082d5b;
+  box-shadow: 0px 4px 10px 4px #00000040;
+  gap: 40px;
+}
+
+
+.itemsContainerWrap {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 20px;
+  word-break: keep-all;
+}
+
+.itemsContainerColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.itemContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+}
+
+h3.innerCardTitle {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 28px;
+  color: #082d5b;
+}
+
+svg.bullet {
+  min-width: 12px !important;
+  width: 12px !important;
+  height: 12px !important;
+}
+
+.item {
+  display: inline;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  color: #082d5b;
+}
+
+.buttonContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  justify-content: center;
+  gap: 25px;
+}
+
+.subDescription {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 28px;
+  text-align: center;
+  color: #072c5a;
+  text-shadow: 0px 4px 2px #00000040;
+}
+
+button.innerButton {
+  border-radius: 11px;
+  padding-top: 15px;
+  padding-right: 50px;
+  padding-bottom: 15px;
+  padding-left: 50px;
+  gap: 20px;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 21px;
+}
+
+.description {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 28px;
+  color: #072c5a;
+}
+
+.featureCardContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: start;
+  max-width: 25%;
+  height: 200px;
+}
+
+.innerCardTitle {
+  text-align: center;
+}
+
+.featureCardDescription {
+  text-align: center;
+  align-items: start;
+  width: 250px;
+}
+
+.stepCardsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: center;
+  gap: 30px;
+}
+
+.stepCardNumber {
+  font-weight: 700;
+  font-size: 35px;
+  line-height: 28px;
+  color: #082d5b;
+}
+
+.stepCardTitle {
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 28px;
+  color: #ffffff;
+}
+
+.stepCardDescription {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  color: #ffffff;
+  position: relative;
+  padding-left: 15px;
+}
+
+.stepCardDescription::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  width: 3px;
+  height: 3px;
+  background-color: white;
+  border-radius: 50%;
+}
+
+.stepCardNotes {
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 28px;
+  background: #072c5a;
+  max-width: 250px;
+  gap: 10px;
+  padding-right: 10px;
+  padding-left: 10px;
+  border-top-right-radius: 5px;
+  border-bottom-right-radius: 5px;
+  background: linear-gradient(
+      0deg,
+      rgba(255, 255, 255, 0.6),
+      rgba(255, 255, 255, 0.6)
+    ),
+    linear-gradient(89.98deg, #ffffff 0.02%, rgba(255, 255, 255, 0.7) 35.32%);
+}
+
+.projectCardsContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: start;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  overflow-x: scroll;
+  overflow-y: visible;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/*
+.projectCardsContainer {
+    flex-direction: column;
+    overflow-x: visible;
+    width: 100%;
+  }
+*/
+
+.timeline::-webkit-scrollbar {
+  display: none;
+}
+
+.projectCardItem {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 28px;
+}
+
+.projectCardCapacity {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.projectCardDescription {
+  font-weight: 300;
+  font-size: 20px;
+  line-height: 28px;
+}
+
+.projectCardImage {
+  width: 100%;
+  height: 325px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.projectCardContent {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+}
+
+.proyectsControls {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 94px;
+  height: 94px;
+  background: #3e6c834d;
+  border-radius: 50px;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+}
+/*
+  .proyectsControls {
+    display: none;
+  }
+*/
+
+svg.proyectsScrollButtonLeft {
+  width: 60px;
+  height: 60px;
+  rotate: 90deg;
+  border-width: 4px;
+  position: absolute;
+  top: 23px;
+  left: 0px;
+  cursor: pointer;
+}
+
+svg.proyectsScrollButtonRight {
+  width: 60px;
+  height: 60px;
+  rotate: -90deg;
+  border-width: 4px;
+  position: absolute;
+  top: 23px;
+  right: 0px;
+  cursor: pointer;
+}
+
+
+
+
+
+.itemsContainerTwoColumns {
+  display: grid !important;
+  grid-template-columns: 1fr !important;
+  gap: 10px 20px;;
+  width: 100%;
+}
+
+/* Mobile: 1 columna */
+.itemsContainerTwoColumns,
+.itemsContainerTwoColumns.MuiBox-root {             /* ↑ más específico que .css-0 */
+  display: grid !important;                         /* vence .css-0 */
+  grid-template-columns: 1fr;
+  gap: 10px 20px;
+  width: 100%;
+}
+
+/* Desktop: 2 columnas */
+@media (min-width: 900px) {
+  .itemsContainerTwoColumns,
+  .itemsContainerTwoColumns.MuiBox-root {
+    grid-template-columns: 1fr 1fr !important;      /* asegura 2 cols en md+ */
+    gap: 15px 32px;
+  }
+/*
+.proyectsControls {
+    display: none;
+  }
+*/
+}
+
+@media (max-width: 600px) {
+  .projectCardsContainer {
+    flex-direction: column;
+    overflow-x: visible;
+    width: 100%;
+  }
+
+  .proyectsControls {
+    display: none;
+  }
+}
+
+
+/*
+@media (min-width: 900px) {
+  .itemsContainerTwoColumns {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 15px 32px;                        
+  }
+}
+*/
+
+
+  .itemsContainerWrap {
+    flex-direction: column;
+    align-items: start;
+    gap: 10px;
+  }
+
+  .buttonContainer {
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+  }
+
+  a.buttonLink {
+    width: 100%;
+  }
+
+  button.innerButton {
+    width: 100%;
+  }
+
+  .featureCardContainer {
+    max-width: 100%;
+    height: auto;
+  }
+
+
+
+
+
+.withAppBarOffset {
+  padding-top: 64px;  /* desktop MUI por defecto */
+}
+
+@media (max-width: 900px) {
+  .withAppBarOffset { padding-top: 56px; } /* mobile */
+   .anchor { scroll-margin-top: 56px; }  /* alto en mobile */
+   .MuiAccordion-root { scroll-margin-top: 56px; }
+
+  .projectCardsContainer {
+    flex-direction: column;
+    overflow-x: visible;
+    width: 100%;
+  }
+
+}
+
+.anchor {
+  scroll-margin-top: 72px;   /* alto aproximado de tu AppBar en desktop */
+}
+
+.MuiAccordion-root { scroll-margin-top: 72px; }

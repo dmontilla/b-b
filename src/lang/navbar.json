@@ -1,0 +1,214 @@
+{
+  "es": {
+    "menu": [
+      {
+        "label": "Servicios",
+        "submenu": [
+          {
+            "label": "Gestión Aduanera Integral",
+            "link": "/es/services?expanded=Gestión+Aduanera+Integral"
+          },
+          {
+            "label": "Freight Forwarding",
+            "link": "/es/services?expanded=Freight+Forwarding"
+          },
+          {
+            "label": "Smart Supply Chain",
+            "link": "/es/services?expanded=Smart+Supply+Chain"
+          },
+          {
+            "label": "Customer experience",
+            "link": "/es/services?expanded=Customer+experience"
+          },
+          {
+            "label": "Strategic Market Expansion",
+            "link": "/es/services?expanded=Strategic+Market+Expansion"
+          },
+          {
+            "label": "Legales & compliance",
+            "link": "/es/services?expanded=Legales+&+compliance"
+          },
+          {
+            "label": "Grandes Proyectos",
+            "link": "/es/services?expanded=Grandes+Proyectos"
+          }
+
+        ],
+        "link": "/es/services"
+      },
+      {
+        "label": "Somos B&B",
+        "submenu": [
+          { "label": "Sobre Nosotros", "link": "/es/somos-bb/about-us" },
+          { "label": "Nuestro Diferencial","link": "/es/somos-bb/our-differential"}
+        ],
+        "link": "/es/somos-bb"
+      },
+      {
+        "label": "Sedes",
+        "link": "/es/locations",
+        "submenu": null
+      },
+      { "label": "Contacto", "link": "/es/contactmail", "submenu": null },
+      { "label": "HR", "link": "/es/contact", "submenu": null },
+      {
+        "label": "Acceso",
+        "link": "",
+        "submenu": [
+          {
+            "label": "Proveedores",
+            "link": "https://proveedores.bybglobalcorp.com/"
+          },
+          {
+            "label": "Colaboradores",
+            "link": "https://bybconsultora.sharepoint.com/sites/inicio"
+          },
+          {
+            "label": "Clientes Tracking",
+            "link": "https://tracking.bybglobalcorp.com/Login.aspx"
+          }
+        ]
+      }
+    ]
+  },
+  "en": {
+    "menu": [
+      {
+        "label": "Services",
+        "submenu": [
+          {
+            "label": "Comprehensive customs management",
+            "link": "/en/services?expanded=comprehensive+customs+management"
+          },
+          {
+            "label": "Freight Forwarding",
+            "link": "/en/services?expanded=freight+forwarding"
+          },
+          {
+            "label": "Smart Supply Solutions",
+            "link": "/en/services?expanded=Smart+Supply+Chain"
+          },
+          {
+            "label": "Customer experience",
+            "link": "/en/services?expanded=customer+experience"
+          },
+          {
+            "label": "Strategic Market Expansion",
+            "link": "/en/services?expanded=strategic+market+expansion"
+          },
+          {
+            "label": "Legal & Compliance Advisory",
+            "link": "/en/services?expanded=Legal+&+compliance+advisory"
+          },
+          {
+            "label": "Large-scale Projects",
+            "link": "/en/services?expanded=large-scale+projects"
+          }          
+        ],
+        "link": "/en/services"
+      },
+      {
+        "label": "About Us",
+        "submenu": [
+          { "label": "About Us", "link": "/en/somos-bb/about-us" },
+          { "label": "Our Competitive Advantage", "link": "/en/somos-bb/our-differential" }
+        ],
+        "link": "/en/somos-bb"
+      },
+      {
+        "label": "Locations",
+        "link": "/en/locations",
+         "submenu": null
+      },
+      { "label": "Contact", "link": "/en/contactmail", "submenu": null },
+      { "label": "HR", "link": "/en/contact", "submenu": null },
+      { "label": "Access", 
+      "link": "", 
+        "submenu": [
+          {
+            "label": "Suppliers",
+            "link": "https://proveedores.bybglobalcorp.com/"
+          },
+          {
+            "label": "Collaborators",
+            "link": "https://bybconsultora.sharepoint.com/sites/inicio"
+          },
+          {
+            "label": "Customer Tracking",
+            "link": "https://tracking.bybglobalcorp.com/Login.aspx"
+          }
+        ]    
+     }
+    ]
+  },
+  "por": {
+    "menu": [
+      {
+        "label": "Serviços",
+        "submenu": [
+          {
+            "label": "Comprehensive customs management",
+            "link": "/por/services?expanded=comprehensive+customs+management"
+          },
+          {
+            "label": "Freight Forwarding",
+            "link": "/por/services?expanded=freight+forwarding"
+          },
+          {
+            "label": "Smart Supply Chain",
+            "link": "/por/services?expanded=smart+supply+chain"
+          },
+          {
+            "label": "Customer experience",
+            "link": "/por/services?expanded=customer+experience"
+          },
+          {
+            "label": "Strategic Market Expansion",
+            "link": "/por/services?expanded=strategic+market+expansion"
+          },
+          {
+            "label": "Legal & Compliance Advisory",
+            "link": "/por/services?expanded=legal+&+compliance+advisory"
+          },
+          {
+            "label": "Large-scale Projects",
+            "link": "/por/services?expanded=large-scale+projects"
+          }          
+        ],
+        "link": "/por/services"
+      },
+      {
+        "label": "Sobre a B&B",
+        "submenu": [
+          { "label": "Sobre Nós", "link": "/por/somos-bb/about-us" },
+          { "label": "Qualidade", "link": "/por/somos-bb/our-differential" }
+        ],
+        "link": ""
+      },
+      {
+        "label": "Unidades",
+        "link": "/por/locations",
+        "submenu": null
+      },
+      { "label": "Contato", "link": "/por/contactmail", "submenu": null },
+      { "label": "HR", "link": "/por/contact", "submenu": null },
+      { "label": "Acesso", 
+         "link": "",
+       "submenu": [
+          {
+            "label": "Fornecedores",
+            "link": "https://proveedores.bybglobalcorp.com/"
+          },
+          {
+            "label": "Colaboradores",
+            "link": "https://bybconsultora.sharepoint.com/sites/inicio"
+          },
+          {
+            "label": "Rastreamiento de clientes",
+            "link": "https://tracking.bybglobalcorp.com/Login.aspx"
+          }
+        ]          
+    }
+    ]
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "es": {
+    "slides": [
+      {
+        "title": "<strong>Somos OEA Seguridad Categorizados por DGA.</strong>",
+        "innerImg": null,
+        "button": "MÁS INFO",
+        "link": null
+      }, 
+      {
+        "title": "Here & <strong>Everywhere</strong>",
+        "subtitle": null,
+        "button": "CONOCENOS",
+        "link": null
+      },
+      {
+        "title": "<strong>Innovamos tu logística</strong>",
+        "subtitle": "¡Descubre nuestras soluciones hoy!",
+        "button": "CONTACTANOS",
+        "link": null
+      },
+      {
+        "title": "<strong>Conecta tu negocio con el mundo.</strong>",
+        "subtitle": "Llega más lejos con nuestra experiencia global.",
+        "button": "EXPLORA MÁS",
+        "link": null
+      }
+    ],
+    "areas": {
+      "title": "Rubros",
+      "areas": [
+        "Energía",
+        "Alimentos y bebidas",
+        "Automotríz",
+        "Autopartes",
+        "Hightech",
+        "Minería",
+        "Industrias Químicas",
+        "Laboratiorio",
+        "Multi Industria",
+        "Agro"
+      ]
+    },
+    "valueStatement": {
+      "content": "Ofrecemos soluciones personalizadas para cada cliente, asegurando eficiencia, cumplimiento y costos competitivos."
+    },
+    "services": {
+      "content": {
+        "title": "Nuestros Servicios",
+        "exploreButton": "Explorar"
+      },
+      "services": [
+        {
+          "title": "Gestión Aduanera Integral",
+          "link": "/es/services?expanded=Gestión+Aduanera+Integral"
+        },
+        {
+          "title": "Freight Forwarding",
+          "link": "/es/services?expanded=Freight+Forwarding"
+        },
+        {
+          "title": "Smart Supply Chain",
+          "link": "/es/services?expanded=Smart+Supply+Chain"
+        },
+        {
+          "title": "Legales y Compliance",
+          "link": "/es/services?expanded=Legales+&+compliance"
+        },
+        {
+          "title": "Customer Experience",
+          "link": "/es/services?expanded=Customer+experience"
+        },
+        {
+          "title": "Strategic Market Expansion",
+          "link": "/es/services?expanded=Strategic+Market+Expansion"
+        },
+        {
+          "title": "Grandes Proyectos",
+          "link": "/es/services?expanded=Grandes+Proyectos"
+        }
+      ]
+    },
+    "certifications": {
+      "content": {
+        "title1": "Certificaciones B&B",
+        "title2": "Somos Compliance",
+        "textHTML": "En B&B estamos convencidos que nuestro <strong>código de ética y conducta</strong> nos ayudará a tomar las decisiones apropiadas en el momento oportuno.",
+        "button1": "Conoce nuestras certificaciones",
+        "button2": "Código de ética y conducta",
+        "button1Link": "/es/somos-bb/our-differential",
+        "button2Link": "/Codigo_de_etica_Conducta.pdf"
+      },
+      "certs": [
+        {
+          "description": "Gestión de la Calidad"
+        },
+        {
+          "description": "Seguridad de la Información"
+        },
+        {
+          "description": "Gestión Antisoborno"
+        }
+      ]
+    },
+    "joinTheTeam": {
+      "title": "Sumate al Team B&B",
+      "content": "Si sos una persona apasionada por los desafíos, con un enfoque dinámico y colaborativo, que valora el crecimiento profesional y personal a través del aprendizaje continuo ¡B&B Global es tu lugar! Envíanos tu CV a ",
+      "button": "¡Quiero saber más!",
+      "email": "empleos@bybglobalcorp.com",
+      "link": null
+    }
+  },
+
+  "en": {
+    "slides": [
+      {
+        "title": "<strong>We are certified as Authorized Economic Operator (AEO), Security Category, certified by Customs.</strong>",
+        "innerImg": null,
+        "button": "MORE INFO",
+        "link": null
+      }, 
+      {
+        "title": "Here & <strong>Everywhere</strong>",
+        "button": "KNOW US",
+        "link": null
+      },
+      {
+        "title": "Reinventing your logistics.",
+        "subtitle": "Discover our solutions today!",
+        "button": "CONTACT US",
+        "link": null
+      },
+      {
+        "title": "Connect your business with the world.",
+        "subtitle": "Go further with our global experience.",
+        "button": "EXPLORE MORE",
+        "link": null
+      }
+
+    ],
+    "areas": {
+      "title": "Sectors",
+      "areas": [
+        "Energy",
+        "Food and Beverages",
+        "Automotive",
+        "Auto Parts",
+        "Hightech",
+        "Mining",
+        "Chemical Industries",
+        "Laboratory",
+        "Multi Industry",
+        "Agro"
+      ]
+    },
+    "valueStatement": {
+      "content": "We offer customized solutions for each client, ensuring efficiency, compliance, and competitive costs."
+    },
+    "services": {
+      "content": {
+        "title": "Our Services",
+        "exploreButton": "Explore"
+      },
+      "services": [
+        {
+          "title": "Comprehensive Customs Management",
+          "link": "/en/services?expanded=comprehensive+customs+management"
+        },
+        {
+          "title": "Freight Forwarding",
+          "link": "/en/services?expanded=freight+forwarding"
+        },
+        {
+          "title": "Smart Supply Chain",
+          "link": "/en/services?expanded=Smart+Supply+Chain"
+        },
+        {
+          "title": "Legal & Compliance Advisory",
+          "link": "/en/services?expanded=Legal+&+compliance+advisory"
+        },
+        {
+          "title": "Customer Experience",
+          "link": "/en/services?expanded=customer+experience"
+        },
+        {
+          "title": "Strategic Market Expansion",
+          "link": "/en/services?expanded=strategic+market+expansion"
+        },
+        {
+          "title": "Large-scale Projects",
+          "link": "/en/services?expanded=large-scale+projects"
+        }
+      ]
+    },
+    "certifications": {
+      "content": {
+        "title1": "B&B Certifications",
+        "title2": "We are Compliance",
+        "textHTML": "At B&B we are convinced that our <strong>code of ethics and conduct</strong> will help us make the right decisions at the right time.",
+        "button1": "Know our certifications",
+        "button2": "Code of ethics and conduct",
+         "button1Link": "/en/somos-bb/our-differential",
+        "button2Link": "/en/codigo-etica"
+      },
+      "certs": [
+        {
+          "description": "Quality Management"
+        },
+        {
+          "description": "Information Security"
+        },
+        {
+          "description": "Anti-Bribery Management"
+        }
+      ]
+    },
+    "joinTheTeam": {
+      "title": "Be part of the B&B Team",
+      "content": "If you are a person passionate about challenges, with a dynamic and collaborative approach, who values professional and personal growth through continuous learning, B&B Global is your place! Send us your CV to ",
+      "email": "empleos@bybglobalcorp.com",
+      "button": "Want to know more!",
+      "link": null
+    }
+  },
+
+  "por": {
+    "slides": [
+      {
+        "title": "<strong>Somos OEA Segurança, categorizados pela Aduana Argentina (DGA).</strong>",
+        "innerImg": null,
+        "button": "MAIS INFO",
+        "link": null
+      },      
+      {
+        "title": "Here & <strong>Everywhere</strong>",
+        "button": "CONHEÇA-NOS",
+        "link": null
+      },
+      {
+        "title": "Conecte seu negócio com o mundo",
+        "subtitle": "Descubra nossas soluções logísticas hoje!",
+        "button": "CONTATE-NOS",
+        "link": null
+      },
+      {
+        "title": "Inovamos sua logística.",
+        "subtitle": "Vá mais longe com nossa experiência global.",
+        "button": "EXPLORAR MAIS",
+        "link": null
+      }
+    ],
+    "areas": {
+      "title": "Setores",
+      "areas": [
+        "Energia",
+        "Alimentos e Bebidas",
+        "Automotivo",
+        "Autopeças",
+        "Hightech",
+        "Mineração",
+        "Indústrias Químicas",
+        "Laboratório",
+        "Multi Indústria",
+        "Agro"
+      ]
+    },
+    "valueStatement": {
+      "content": "Oferecemos soluções personalizadas para cada cliente, garantindo eficiência, conformidade e custos competitivos."
+    },
+    "services": {
+      "content": {
+        "title": "Nossos Serviços",
+        "exploreButton": "Explorar"
+      },
+      "services": [
+        {
+          "title": "Comprehensive customs management",
+          "link": "/por/services?expanded=comprehensive+customs+management"
+        },
+        {
+          "title": "Freight Forwarding",
+          "link": "/por/services?expanded=freight+forwarding"
+        },        
+        {
+          "title": "Smart Supply Chain",
+          "link": "/por/services?expanded=smart+supply+chain"
+        },
+        {
+          "title": "Legal & Compliance Advisory",
+          "link": "/por/services?expanded=legal+&+compliance+advisory"
+        },
+        {
+          "title": "Customer experience",
+          "link": "/por/services?expanded=customer+experience"
+        },
+        {
+          "title": "Strategic Market Expansion",
+          "link": "/por/services?expanded=strategic+market+expansion"
+        },
+        {
+          "title": "Large-scale Projects",
+          "link": "/por/services?expanded=large-scale+projects"
+        }
+      ]
+    },
+    "certifications": {
+      "content": {
+        "title1": "Certificações B&B",
+        "title2": "Somos Compliance",
+        "textHTML": "Na B&B estamos convencidos de que nosso <strong>código de ética e conduta</strong> nos ajudará a tomar as decisões apropriadas no momento oportuno.",
+        "button1": "Conheça nossas certificações",
+        "button2": "Código de ética e conduta",
+        "button1Link": "/por/somos-bb/our-differential",
+        "button2Link": "/por/codigo-etica"
+      },
+      "certs": [
+        {
+          "description": "Processos de Qualidade"
+        },
+        {
+          "description": "Segurança da Informação"
+        },
+        {
+          "description": "Integridade Corporativa"
+        }
+      ]
+    },
+    "joinTheTeam": {
+      "title": "faça parte do nosso time",
+      "content": "Se você é uma pessoa apaixonada por desafios, com uma abordagem dinâmica e colaborativa, que valoriza o crescimento profissional e pessoal por meio do aprendizado contínuo, a B&B Global é o seu lugar! Envie-nos seu CV para ",
+      "email": "empleos@bybglobalcorp.com",
+      "button": "Quero saber mais!",
+      "link": null
+    }
+  }
+}

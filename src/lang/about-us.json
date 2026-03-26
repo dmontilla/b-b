@@ -1,0 +1,269 @@
+{
+  "es": {
+    "cards": [
+      { "title": "Sobre Nosotros", "section": "about-us" },
+      { "title": "Nuestro Diferencial", "section": "our-differential" }
+    ],
+    "aboutUs": {
+      "whatWeDo": {
+        "title": "Transformamos Desafíos en Oportunidades",
+        "text1": "En B&B Global, nuestro objetivo es impulsar el comercio exterior con soluciones integrales que fomenten la transparencia, la eficiencia, y aseguren procesos optimizados y confiables. Nos enfocamos en agregar valor a nuestros clientes y socios, ayudando a las empresas a crecer globalmente y ser competitivas en el mercado internacional.",
+        "text2": "Detrás de cada solución integral, hay un equipo comprometido con la excelencia. Contamos con profesionales especializados que trabajan con enfoque estratégico y pasión por lo que hacen."
+      },
+      "members": [
+        {
+          "image": "/pbuenader.webp",
+          "name": "Paul Buenader",
+          "role": "Presidente"
+        },
+        {
+          "image": "/abuenader.webp",
+          "name": "Álvaro Buenader",
+          "role": "Vicepresidente"
+        },
+        {
+          "image": "/vbuenader.webp",
+          "name": "Valentin Buenader",
+          "role": "Director Global"
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1996",
+          "text": "Fundación"
+        },
+        {
+          "year": "2006",
+          "text": "PYME con perfil corporativo"
+        },
+        {
+          "year": "2015",
+          "text": "Ampliación de Servicios integrales"
+        },
+        {
+          "year": "2018",
+          "text": "Regionalización"
+        },
+        {
+          "year": "2022",
+          "text": "Globalización"
+        },
+        {
+          "year": "2024",
+          "text": "Innovación Global"
+        },
+        {
+          "year": "Hoy",
+          "text": "Optimización Tecnológica"
+        },
+        {
+          "year": "Futuro",
+          "text": "Vamos por mas!"
+        }
+      ],
+      "commitment": {
+        "bigCard": {
+          "titleHTML": "Compromiso con la <span style='color:#082D5B'>Comunidad</span> y el <span style='color:#91FFCB'>Medioambiente</span>",
+          "text": "En B&B Global, creemos que el crecimiento sostenible es el resultado de un compromiso real con la sociedad y el medioambiente. A través de acciones concretas de Responsabilidad Social Empresarial (RSE), generamos un impacto positivo en nuestra comunidad y en toda nuestra cadena de valor.",
+          "bottomText": "Creemos en un futuro más responsable, innovador y sostenible."
+        },
+        "pillars": [
+          {
+            "title": "Apoyo Social",
+            "description": "Impulsamos programas educativos, culturales y deportivos, fomentando la inclusión y el desarrollo de comunidades vulnerables."
+          },
+          {
+            "title": "Sostenibilidad Ambiental",
+            "description": "Promovemos el uso responsable de los recursos, la reducción de emisiones y la implementación de iniciativas ecológicas como reciclaje y energías renovables."
+          },
+          {
+            "title": "Ética y Transparencia",
+            "description": "Adoptamos prácticas de comercio justo, buen gobierno corporativo y trabajamos con proveedores alineados con nuestros valores de sostenibilidad."
+          },
+          {
+            "title": "Inserción Laboral",
+            "description": "A través de pasantías en alianza con centros educativos, brindamos oportunidades de formación y crecimiento profesional para jóvenes talentos."
+          }
+        ]
+      }
+    }
+  },
+  "en": {
+    "cards": [
+      { "title": "About Us", "section": "about-us" },
+      { "title": "Our Differential", "section": "our-differential" }
+    ],
+    "aboutUs": {
+      "whatWeDo": {
+        "title": "We Transform Challenges into Opportunities",
+        "text1": "At B&B Global, our goal is to drive foreign trade with comprehensive solutions that promote transparency, efficiency, and ensure optimized and reliable processes. We focus on adding value to our clients and partners, helping companies grow globally and be competitive in the international market.",
+        "text2": "Behind every comprehensive solution, there is a team committed to excellence. We have specialized professionals who work with strategic focus and passion for what they do."
+      },
+      "members": [
+        {
+          "image": "/pbuenader.webp",
+          "name": "Paul Buenader",
+          "role": "President"
+        },
+        {
+          "image": "/abuenader.webp",
+          "name": "Álvaro Buenader",
+          "role": "Vice President"
+        },
+        {
+          "image": "/vbuenader.webp",
+          "name": "Valentin Buenader",
+          "role": "Global Director"
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1996",
+          "text": "Established"
+        },
+        {
+          "year": "2006",
+          "text": "Small business with a corporate identity"
+        },
+        {
+          "year": "2015",
+          "text": "Broadening of Full-Service Solutions"
+        },
+        {
+          "year": "2018",
+          "text": "Regional Expansion"
+        },
+        {
+          "year": "2022",
+          "text": "Global Expansion"
+        },
+{
+          "year": "2024",
+          "text": "Global Innovation"
+        },
+        {
+          "year": "Today",
+          "text": "IT Optimization"
+        },
+        {
+          "year": "Future",
+          "text": "Let’s go for more!"
+        }
+      ],
+      "commitment": {
+        "bigCard": {
+          "titleHTML": "Commitment to Community and Environment",
+          "text": "At B&B Global, we believe that sustainable growth is the result of a real commitment to society and the environment. Through concrete actions of Corporate Social Responsibility (CSR), we generate a positive impact on our community and throughout our value chain.",
+          "bottomText": "We believe in a more responsible, innovative, and sustainable future."
+        },
+        "pillars": [
+          {
+            "title": "Social Support",
+            "description": "We promote educational, cultural, and sports programs, fostering inclusion and the development of vulnerable communities."
+          },
+          {
+            "title": "Environmental Sustainability",
+            "description": "We promote the responsible use of resources, emission reduction, and the implementation of ecological initiatives such as recycling and renewable energies."
+          },
+          {
+            "title": "Ethics and Transparency",
+            "description": "We adopt fair trade practices, good corporate governance, and work with suppliers aligned with our sustainability values."
+          },
+          {
+            "title": "Labor Insertion",
+            "description": "Through internships in partnership with educational centers, we provide training and professional growth opportunities for young talents."
+          }
+        ]
+      }
+    }
+  },
+  "por": {
+    "cards": [
+      { "title": "Sobre Nós", "section": "about-us" },
+      { "title": "Nosso Diferencial", "section": "our-differential" }
+    ],
+    "aboutUs": {
+      "whatWeDo": {
+        "title": "Transformamos Desafios em Oportunidades",
+        "text1": "Na B&B Global, nosso objetivo é impulsionar o comércio exterior com soluções integradas que promovam a transparência, a eficiência e garantam processos otimizados e confiáveis. Focamos em agregar valor aos nossos clientes e parceiros, ajudando as empresas a crescer globalmente e serem competitivas no mercado internacional.",
+        "text2": "Por trás de cada solução integrada, há uma equipe comprometida com a excelência. Contamos com profissionais especializados que trabalham com foco estratégico e paixão pelo que fazem."
+      },
+      "members": [
+        {
+          "image": "/pbuenader.webp",
+          "name": "Paul Buenader",
+          "role": "Presidente"
+        },
+        {
+          "image": "/abuenader.webp",
+          "name": "Álvaro Buenader",
+          "role": "Vice-presidente"
+        },
+        {
+          "image": "/vbuenader.webp",
+          "name": "Valentin Buenader",
+          "role": "Diretor Global"
+        }
+      ],
+      "timeline": [
+        {
+          "year": "1996",
+          "text": "Fundação"
+        },
+        {
+          "year": "2006",
+          "text": "PME com perfil corporativo"
+        },        
+        {
+          "year": "2015",
+          "text": "Ampliação de Serviços integrais"
+        },
+        {
+          "year": "2018",
+          "text": "Regionalização"
+        },
+        {
+          "year": "2022",
+          "text": "Globalização"
+        },
+        {
+          "year": "2024",
+          "text": "inovação global"
+        },
+{
+          "year": "hoje",
+          "text": "Otimização Tecnológica"
+        },
+        {
+          "year": "Futuro",
+          "text": "Vamos por mais!"
+        }        
+      ],
+      "commitment": {
+        "bigCard": {
+          "titleHTML": "Compromisso com a Comunidade e o Meio Ambiente",
+          "text": "Na B&B Global, acreditamos que o crescimento sustentável é o resultado de um compromisso real com a sociedade e o meio ambiente. Através de ações concretas de Responsabilidade Social Empresarial (RSE), geramos um impacto positivo em nossa comunidade e em toda a nossa cadeia de valor.",
+          "bottomText": "Acreditamos em um futuro mais responsável, inovador e sustentável."
+        },
+        "pillars": [
+          {
+            "title": "Apoio Social",
+            "description": "Promovemos programas educacionais, culturais e esportivos, promovendo a inclusão e o desenvolvimento de comunidades vulneráveis."
+          },
+          {
+            "title": "Sustentabilidade Ambiental",
+            "description": "Promovemos o uso responsável dos recursos, a redução de emissões e a implementação de iniciativas ecológicas como reciclagem e energias renováveis."
+          },
+          {
+            "title": "Ética e Transparência",
+            "description": "Adotamos práticas de comércio justo, boa governança corporativa e trabalhamos com fornecedores alinhados aos nossos valores de sustentabilidade."
+          },
+          {
+            "title": "Inserção Laboral",
+            "description": "Através de estágios em parceria com centros educacionais, oferecemos oportunidades de formação e crescimento profissional para jovens talentos."
+          }
+        ]
+      }
+    }
+  }
+}

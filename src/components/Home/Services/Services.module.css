@@ -1,0 +1,113 @@
+.container {
+    background-color: var(--primary);
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.title {
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 54px;
+    color: white;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.service {
+    position: relative;
+    overflow: hidden;
+    border: 1px solid #BBFFDF;
+    outline: none;
+    border-radius: 15px;
+    width: 300px;
+    padding: 40px;
+    height: 170px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 10px;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, outline 0.3s ease;
+}
+
+/* Gradient background layer 1 (default) */
+.service::before,
+.service::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  z-index: 0;
+  transition: opacity 0.4s ease;
+  pointer-events: none;
+}
+
+.service::before {
+  background: radial-gradient(52.9% 145.92% at 2.24% 94.33%, rgba(187, 255, 223, 0.2) 0%, rgba(7, 44, 90, 0.2) 100%);
+  opacity: 1;
+}
+
+.service::after {
+  background: radial-gradient(52.9% 145.92% at 2.24% 94.33%, rgba(187, 255, 223, 0.7) 0%, rgba(7, 44, 90, 0.7) 100%);
+  opacity: 0;
+}
+
+.service:hover::before {
+  opacity: 0;
+}
+
+.service:hover::after {
+  opacity: 1;
+}
+
+.service:hover {
+  border-color: #BBFFDF;
+  outline: 1px solid #BBFFDF;
+  box-shadow: 0px 4px 5px 0px #91FFCB33;
+}
+
+.service > * {
+  position: relative;
+  z-index: 1;
+}
+
+.service p {
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 32px;
+  text-align: center;
+  color: white;
+}
+
+.service span {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 21px;
+  color: #91FFCB;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 10px;
+}
+
+@media (max-width: 900px) {
+  .services {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    width: 100%;
+  }
+
+  .service {
+    width: 100%;
+    height: 130px;
+    padding: 15px 40px;
+  }
+}

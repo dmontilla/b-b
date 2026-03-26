@@ -1,0 +1,317 @@
+{
+  "es": {
+    "title": "Nuestras Sedes",
+    "cardsContent": [
+      {
+        "id": "ar_group",
+        "title": "Sucursales Argentina",
+        "subtitle": "CABA y otras sedes",
+        "titleLink": "/",
+        "location": "Buenos Aires, Argentina",
+        "lat": -34.6037,
+        "lng": -58.3816,
+        "email": "comercial@bybglobalcorp.com",
+        "background": "/brasil-background.webp",
+        "contactButton": "Contáctanos",
+        "buttonLink": "/",
+        "tags": [
+          { "item": "Casa Central: San Telmo, CABA", "lat": -34.6037, "lng": -58.3816, "subItems": null },
+          { "item": "Aeropuerto Internacional Ezeiza, GBA", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Lomas del Palomar, GBA", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Campana, GBA", "lat": -34.164, "lng": -58.959, "subItems": null },
+          { "item": "Mar del Plata, GBA", "lat": -38.005, "lng": -57.542, "subItems": null },
+          { "item": "Rosario, Santa Fe", "lat": -32.958, "lng": -60.693, "subItems": null },
+          { "item": "Paso de los Libres, Corrientes", "lat": -29.713, "lng": -57.087, "subItems": null }
+        ],
+        "bigTags": null
+      },
+      {
+        "id": "brasil",
+        "title": "Sucursal Brasil",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Uruguaiana - Río Grande del Sur, Brasil",
+        "lat": -29.7591,
+        "lng": -57.0873,
+        "email": "comercialbr@bybglobalcorp.com",
+        "background": "/brasil-background.webp",
+        "contactButton": "Contáctanos",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      },
+      {
+        "id": "paraguay",
+        "title": "Sucursal Paraguay",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Asunción, Paraguay",
+        "lat": -25.2637,
+        "lng": -57.5759,
+        "email": "comercialpy@bybglobalcorp.com",
+        "background": "/paraguay-background.webp",
+        "contactButton": "Contáctanos",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      },
+      {
+        "id": "uruguay",
+        "title": "Sucursal Uruguay",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Montevideo, Uruguay",
+        "lat": -34.9011,
+        "lng": -56.1645,
+        "email": "comercialuy@bybglobalcorp.com",
+        "background": "/uruguay-background.webp",
+        "contactButton": "Contáctanos",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      },
+      {
+        "id": "usa",
+        "title": "Sucursal USA",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Miami, Florida, USA",
+        "lat": 25.7617,
+        "lng": -80.1918,
+        "email": "salesusa@bybglobalcorp.com",
+        "background": "/usa-background.webp",
+        "contactButton": "Contáctanos",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      },
+      {
+        "id": "espana",
+        "title": "Sucursal España",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Madrid & Barcelona, España",
+        "lat": 40.4168,
+        "lng": -3.7038,
+        "email": "saleseurope@bybglobalcorp.com",
+        "background": "/españa-background.webp",
+        "contactButton": "Contáctanos",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      }
+    ]
+  },
+  "en": {
+    "title": "Our Branches",
+    "cardsContent": [
+      {
+        "id": "ar_group",
+        "title": "Argentina Branches",
+        "subtitle": "CABA & other locations",
+        "titleLink": "/",
+        "location": "Buenos Aires, Argentina",
+        "lat": -34.6037,
+        "lng": -58.3816,
+        "email": "comercial@bybglobalcorp.com",
+        "background": "/brasil-background.webp",
+        "contactButton": "Contact Us",
+        "buttonLink": "/",
+        "tags": [
+          { "item": "Head Office: San Telmo, Buenos Aires", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Ezeiza International Airport, GBA", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Lomas del Palomar, GBA", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Campana, GBA", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Mar del Plata, GBA", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Rosario, Santa Fe", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Paso de los Libres, Corrientes", "lat": -34.619, "lng": -58.371, "subItems": null }
+        ],
+        "bigTags": null
+      },
+      {
+        "id": "brasil",
+        "title": "Brazil Branch",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Uruguaiana - Rio Grande do Sul, Brazil",
+        "lat": -29.7591,
+        "lng": -57.0873,
+        "email": "comercialbr@bybglobalcorp.com",
+        "background": "/brasil-background.webp",
+        "contactButton": "Contact Us",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      },
+      {
+        "id": "paraguay",
+        "title": "Paraguay Branch",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Asunción, Paraguay",
+        "lat": -25.2637,
+        "lng": -57.5759,
+        "email": "comercialpy@bybglobalcorp.com",
+        "background": "/paraguay-background.webp",
+        "contactButton": "Contact Us",
+        "buttonLink": "/",
+        "tags": [
+        ],
+        "bigTags": null
+      },
+      {
+        "id": "uruguay",
+        "title": "Uruguay Branch",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Montevideo, Uruguay",
+        "lat": -34.9011,
+        "lng": -56.1645,
+        "email": "comercialuy@bybglobalcorp.com",
+        "background": "/uruguay-background.webp",
+        "contactButton": "Contact Us",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      },
+      {
+        "id": "usa",
+        "title": "USA Branch",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Miami, Florida, USA",
+        "lat": 25.7617,
+        "lng": -80.1918,
+        "email": "salesusa@bybglobalcorp.com",
+        "background": "/usa-background.webp",
+        "contactButton": "Contact Us",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      },
+      {
+        "id": "espana",
+        "title": "Spain Branch",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Madrid & Barcelona, Spain",
+        "lat": 40.4168,
+        "lng": -3.7038,
+        "email": "saleseurope@bybglobalcorp.com",
+        "background": "/españa-background.webp",
+        "contactButton": "Contact Us",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      }
+    ]
+  },
+  "por": {
+    "title": "Nossas Filiais",
+    "cardsContent": [
+      {
+        "id": "ar_group",
+        "title": "Filiais Argentina",
+        "subtitle": "CABA e outras sedes",
+        "titleLink": "/",
+        "location": "Buenos Aires, Argentina",
+        "lat": -34.6037,
+        "lng": -58.3816,
+        "email": "comercial@bybglobalcorp.com",
+        "background": "/brasil-background.webp",
+        "contactButton": "Contate-nos",
+        "buttonLink": "/",
+        "tags": [
+          { "item": "Sede Central: San Telmo, Buenos Aires", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Aeroporto Internacional de Ezeiza, GBA", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Lomas del Palomar, GBA", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Campana, GBA", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Mar del Plata, GBA", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Rosário, Santa Fé", "lat": -34.619, "lng": -58.371, "subItems": null },
+          { "item": "Paso de los Libres, Corrientes", "lat": -34.619, "lng": -58.371, "subItems": null }
+        ],
+        "bigTags": null
+      },
+      {
+        "id": "brasil",
+        "title": "Filial Brasil",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Uruguaiana - Rio Grande do Sul, Brasil",
+        "lat": -29.7591,
+        "lng": -57.0873,
+        "email": "comercialbr@bybglobalcorp.com",
+        "background": "/brasil-background.webp",
+        "contactButton": "Contate-nos",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      },
+      {
+        "id": "paraguay",
+        "title": "Filial Paraguai",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Assunção, Paraguai",
+        "lat": -25.2637,
+        "lng": -57.5759,
+        "email": "comercialpy@bybglobalcorp.com",
+        "background": "/paraguay-background.webp",
+        "contactButton": "Contate-nos",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      },
+      {
+        "id": "uruguay",
+        "title": "Filial Uruguai",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Montevidéu, Uruguai",
+        "lat": -34.9011,
+        "lng": -56.1645,
+        "email": "comercialuy@bybglobalcorp.com",
+        "background": "/uruguay-background.webp",
+        "contactButton": "Contate-nos",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      },
+      {
+        "id": "usa",
+        "title": "Filial EUA",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Miami, Flórida, EUA",
+        "lat": 25.7617,
+        "lng": -80.1918,
+        "email": "salesusa@bybglobalcorp.com",
+        "background": "/usa-background.webp",
+        "contactButton": "Contate-nos",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      },
+      {
+        "id": "espana",
+        "title": "Filial Espanha",
+        "subtitle": "",
+        "titleLink": "/",
+        "location": "Madri & Barcelona, Espanha",
+        "lat": 40.4168,
+        "lng": -3.7038,
+        "email": "saleseurope@bybglobalcorp.com",
+        "background": "/españa-background.webp",
+        "contactButton": "Contate-nos",
+        "buttonLink": "/",
+        "tags": [],
+        "bigTags": null
+      }
+    ]
+  }
+}
+
+
+
+
+

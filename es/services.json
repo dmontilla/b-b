@@ -1,0 +1,961 @@
+{
+  "es": [
+    {
+      "title": "Gestión Aduanera Integral",
+      "description": "Somos Despachantes de Aduana. Brindamos soluciones que garantizan eficiencia y cumplimiento con normativas internacionales en cada etapa del proceso. Con nuestra experiencia, optimizamos tus operaciones, maximizando beneficios fiscales y minimizando riesgos operativos.",
+      "innerCards": [
+        {
+          "type": "seeMore",
+          "title": null,
+          "itemsLayout": "twoColumns",
+          "items": [
+            {
+              "label": "Despacho de Importación",
+              "link": null
+            },
+            {
+              "label": "Despacho Permiso de Exportación",
+              "link": null
+            },
+            {
+              "label": "Intervenciones Previas ante terceros Organismos",
+              "link": null
+            },
+            {
+              "label": "Admisiones Temporales, Prórrogas y Cancelaciones",
+              "link": null
+            },
+            {
+              "label": "Clasificación Arancelaria",
+              "link": null
+            },
+            {
+              "label": "Drawback y Reintegros",
+              "link": null
+            },
+            {
+              "label": "Reposición de Stock (Régimen de Reposición de existencias)",
+              "link": null
+            },
+            {
+              "label": "Servicios en Zona Franca y Depósito Fiscal",
+              "link": null
+            },
+            {
+              "label": "Warehousing",
+              "link": null
+            },
+            {
+              "label": "Consultoría Integral COMEX",
+              "link": null
+            },
+            {
+              "label": "Consultoría en Clasificación Arancelaria y Cumplimiento Normativo",
+              "link": null
+            }
+          ]
+        }
+      ],
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": null,
+      "subDescription": null,
+      "button": {
+        "text": "Contactanos",
+        "link": null
+      }
+    },
+    {
+      "title": "Freight Forwarding",
+      "description": "Somos el Agente de Cargas ideal para gestionar transporte multimodal internacional. Coordinamos cada aspecto del envío, trabajando con una red global de partners y gestionando toda la documentación necesaria para cumplir con las normativas aduaneras internacionales.",
+      "innerCards": [
+        {
+          "type": "accordion",
+          "title": "Cargas Internacionales",
+          "itemsLayout": "wrap",
+          "items": [
+            {
+              "label": "Marítimo (FCL - LCL)",
+              "link": null
+            },
+            {
+              "label": "Aéreo (PAX – CAO)",
+              "link": null
+            },
+            {
+              "label": "Terrestre (FTL - LTL)",
+              "link": null
+            },
+            {
+              "label": "Multimodal",
+              "link": null
+            },
+            {
+              "label": "Consolidados Marítimos",
+              "link": null
+            },
+            {
+              "label": "Consolidados Aéreos",
+              "link": null
+            },
+            {
+              "label": "Carga general, proyecto, refrigerada (reefer), a granel, sobredimensionada, peligrosa",
+              "link": null
+            }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "Logística Doméstica",
+          "itemsLayout": "wrap",
+          "items": [
+            {
+              "label": "Carga General (Camión Completo / Carga Suelta)",
+              "link": null
+            },
+            {
+              "label": "Transporte Puerto – Planta (Importación / Exportación)",
+              "link": null
+            },
+            {
+              "label": "Carga Proyecto",
+              "link": null
+            },
+            {
+              "label": "Carga Refrigerada (Reefer)",
+              "link": null
+            },
+            {
+              "label": "Carga a Granel",
+              "link": null
+            },
+            {
+              "label": "Carga Sobredimensionada",
+              "link": null
+            },
+            {
+              "label": "Carga Peligrosa",
+              "link": null
+            }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "Warehousing",
+          "itemsLayout": "wrap",
+          "items": [
+            {
+              "label": "Depósito Fiscal / Nacional",
+              "link": null
+            },
+            {
+              "label": "Zona Franca",
+              "link": null
+            },
+            {
+              "label": "Consolidación y Desconsolidación",
+              "link": null
+            },
+            {
+              "label": "Logística Inversa",
+              "link": null
+            },
+            {
+              "label": "Almacenaje y Distribución",
+              "link": null
+            }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "Seguros Internacionales",
+          "itemsLayout": "wrap",
+          "items": [
+            {
+              "label": "Asesoramiento y planes de cobertura",
+              "link": null
+            }
+          ]
+        }
+      ],
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": null,
+      "subDescription": null,
+      "button": {
+        "text": "Cotiza ahora",
+        "link": null
+      }
+    },
+    {
+      "title": "Smart Supply Chain",
+      "description": "En B&B Global, ofrecemos un servicio completo de gestión de la cadena de suministro, asegurando que cada etapa de tus operaciones internacionales sea eficiente, segura, medible y rentable.",
+      "innerCards": [
+        {
+          "type": "seeMore",
+          "title": null,
+          "itemsLayout": "column",
+          "items": [
+            {
+              "label": "Servicio integral de Supply Chain E2E (punta a punta).",
+              "link": null
+            },
+            {
+              "label": "Soluciones para toda la cadena de abastecimiento: desde activación de órdenes de compra a proveedores del exterior hasta la entrega en los clientes finales.",
+              "link": null
+            },
+            {
+              "label": "Gestión profesional sobre el Comercio Exterior, la Logística Internacional y Aduana de exportación e importación",
+              "link": null
+            },
+            {
+              "label": "Control integral de operaciones internacionales con especial foco en la optimización de tiempos y costos operativos.",
+              "link": null
+            },
+            {
+              "label": "Clasificación Arancelaria",
+              "link": null
+            },
+            {
+              "label": "Drawback y Reintegros",
+              "link": null
+            }
+          ]
+        }
+      ],
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": null,
+      "subDescription": "¡Optimiza tu cadena de suministro con B&B Global!",
+      "button": {
+        "text": "Contáctanos ahora",
+        "link": null
+      }
+    },
+    {
+      "title": "Customer Experience",
+      "description": "Con una visión estratégica y focalizados en brindar una experiencia positiva, en B&B nos destacamos por pensar en soluciones eficientes para optimizar la Gestión Operativa de nuestros clientes.",
+      "innerCards": [
+        {
+          "title": "KPIs y Soluciones",
+          "description": "Para mejorar y proveer información de calidad, anticipándonos a las necesidades del cliente.",
+          "image": "/kpis-soluciones.webp"
+        },
+        {
+          "title": "Smart",
+          "description": "Metodología donde se establecen metas - objetivos.",
+          "image": "/smart.webp"
+        },
+        {
+          "title": "Comunicación Eficaz",
+          "description": "Con nuestros clientes para mejorar la proactividad, eficiencia y empatía.",
+          "image": "/comunicacion-eficaz.webp"
+        },
+        {
+          "title": "Feedback",
+          "description": "En busca de la mejora continua.",
+          "image": "/feedback.webp"
+        }
+      ],
+      "featureCards":null,
+      "projectCards": null,
+      "stepCards": null,
+      "subDescription": "¡Optimiza tus Operaciones con B&B Global!",
+      "button": {
+        "text": "Contáctanos",
+        "link": null
+      }
+    },
+    {
+      "title": "Strategic Market Expansion",
+      "description": "Para empresas que buscan expandirse y comercializar sus productos en mercados internacionales. Nuestro propósito es asegurar que tu proceso de globalización sea un caso de éxito.",
+      "innerCards": null,
+      "featureCards": null,
+      "stepCards": [
+        {
+          "number": "01",
+          "title": "Investigación Primaria",
+          "description": [
+            "Datos y estadísticas anuales",
+            "Proyección de importaciones",
+            "Análisis impositivo del producto"
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Investigación General",
+          "note": "(Incluye investigación primaria)",
+          "description": [
+            "Información principales importadores",
+            "Transporte y costo logístico integral",
+            "Detalle de ferias y exposiciones de interés"
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Investigación Premium",
+          "note": "(Incluye investigación general)",
+          "description": [
+            "Información de competencia y contacto de importadores",
+            "Análisis estratégico de factores externos PESTEL (Político - Ambiental - Salud - Tecnológico - Social - Legal)",
+            "Análisis FODA (Fortalezas y Debilidades, Oportunidades y Amenazas)"
+          ]
+        }
+      ],
+      "projectCards": null,
+      "subDescription": null,
+      "button": {
+        "text": "Contáctanos",
+        "link": null
+      }
+    },
+    {
+      "title": "Legales & Compliance",
+      "description": null,
+      "innerCards": [
+        {
+          "type": "accordion",
+          "title": null,
+          "itemsLayout": "column",
+          "items": [
+            { "label": "Defensa en sumarios e infracciones aduaneras", "link": null },
+            { "label": "Valoración y origen de mercaderías", "link": null },
+            { "label": "Registro de importadores/exportadores", "link": null },
+            { "label": "Procedimientos, impugnaciones y repeticiones", "link": null },
+            { "label": "Aduanas domiciliarias", "link": null },
+            { "label": "Asesoría legal en comercio exterior", "link": null }
+          ]
+        },
+  	    {
+          "type": "accordion",
+          "title": "Asesoría Compliance",
+          "itemsLayout": "column",
+          "items": [
+            {
+              "label": "Programa de integridad y capacitaciones",
+              "link": null
+            },
+            {
+              "label": "Servicio de Compliance Officer externo",
+              "link": null
+            },
+            {
+              "label": "Implementación y seguimiento de políticas",
+              "link": null
+            }]
+        },
+	      {
+          "type": "accordion",
+          "title": "Certificación OEA",
+          "itemsLayout": "column",
+          "items": [
+            {
+              "label": "Asesoramiento integral y personalizado",
+              "link": null
+            },
+            {
+              "label": "Capacitación y desarrollo de Manuales de Seguridad",
+              "link": null
+            },
+            {
+              "label": "Gestión completa del proceso de certificación OEA",
+              "link": null
+            },
+            {
+              "label": "Metodología alineada a normas internacionales",
+              "link": null
+            }
+          ],
+          "featureCards": null,
+          "stepCards": null,
+          "projectCards": null,
+          "subDescription": null,
+          "button": {
+        "text": "Necesito Asesorarme",
+        "link": null
+          }
+        },
+        {
+      "title": "Grandes Proyectos",
+      "description": null,
+      "innerCards": null,
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": [
+        {
+          "name": "Parque Solar Los Molles",
+          "capacityText": "Capacidad:",
+          "capacity": "90 MW",
+          "location": "Mendoza, Argentina",
+          "description": "Coordinamos la Gestión Aduanera y la Logística internacional de más de 500 contenedores de paneles.",
+          "image": "/parque-molles.webp"
+        },
+        {
+          "name": "Parque Solar Anchoris II",
+          "capacityText": "Capacidad:",
+          "capacity": "115 MW",
+          "location": "Mendoza, Argentina",
+          "description": "Coordinamos la gestión aduanera y liberación de 675 contenedores de trackers y paneles.",
+          "image": "/parque-anchoris-ii.webp"
+        },
+        {
+          "name": "Parque Solar Anchoris IV",
+          "capacityText": "Capacidad:",
+          "capacity": "65 MW",
+          "location": "Mendoza, Argentina",
+          "description": "Proyecto solar en expansión ubicado en Luján de Cuyo. Participamos gestionando la logística internacional y documentación de 390 contenedores con equipos clave para su instalación.",
+          "image": "/parque-anchoris-iv.webp"
+        },
+        {
+          "name": "Parque Fotovoltáico San Juan Sur",
+          "capacityText": "Capacidad:",
+          "capacity": "156 MW",
+          "location": "San Juan, Argentina",
+          "description": "Gestionamos la importación de paneles y equipos críticos para este parque solar finalizado, fortaleciendo la infraestructura energética de San Juan.",
+          "image": "/parque-sanjuansur.webp"
+        },
+        {
+          "name": "Parque Eólico Zonda",
+          "capacityText": "Capacidad:",
+          "capacity": "50 MW",
+          "location": "San Juan, Argentina",
+          "description": "Acompañamos las operaciones de importación y gestión documental para uno de los mayores parques eólicos de la provincia, compuesto por 9 aerogeneradores de 5,5 MW cada uno.",
+          "image": "/parque-zonda.webp"
+        }
+      ],
+      "subDescription": null,
+      "button": null
+        }
+       ]
+    }
+  ],
+ "en": [
+    {
+      "title": "Customs Management",
+      "description": "We are Customs Brokers. We provide solutions that guarantee efficiency and compliance with international regulations at every stage of the process. With our expertise, we optimize your operations, maximizing tax benefits and minimizing operational risks.",
+      "innerCards": [
+        {
+          "type": "seeMore",
+          "title": null,
+          "itemsLayout": "twoColumns",
+          "items": [
+            { "label": "Import Customs Clearance", "link": null },
+            { "label": "Export Clearance", "link": null },
+            { "label": "Third-Party Agency Approvals & Prior Interventions", "link": null },
+            { "label": "Temporary Admissions, Extensions and Cancellations", "link": null },
+            { "label": "Tariff Classification", "link": null },
+            { "label": "Drawback and Refunds", "link": null },
+            { "label": "Stock Replacement Regime", "link": null },
+            { "label": "Services in Free Trade Zones and Bonded Warehouses", "link": null },
+            { "label": "Warehousing", "link": null },
+            { "label": "International Trade Consulting", "link": null },
+            { "label": "Advisory on Tariff Classification and Regulatory Compliance", "link": null }
+          ]
+        }
+      ],
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": null,
+      "subDescription": null,
+      "button": { "text": "Contact Us", "link": null }
+    },
+    {
+      "title": "Freight Forwarding",
+      "description": "We are the ideal Freight Forwarder to manage international multimodal transport. We coordinate every aspect of the shipment, working with a global network of partners and managing all necessary documentation to comply with international customs regulations.",
+      "innerCards": [
+        {
+          "type": "accordion",
+          "title": "International Cargo",
+          "itemsLayout": "wrap",
+          "items": [
+            { "label": "Ocean Freight (FCL - LCL)", "link": null },
+            { "label": "Air Freight (PAX - CAO)", "link": null },
+            { "label": "Ground Transportation (Domestic / Overland, FTL / LTL)", "link": null },
+            { "label": "Multimodal Shipping", "link": null },
+            { "label": "Maritime / Air Consolidation", "link": null },
+            { "label": "General, project, reefer, bulk, oversized, hazardous cargo", "link": null }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "Domestic Logistics",
+          "itemsLayout": "wrap",
+          "items": [
+            { "label": "General Cargo (FTL / LTL)", "link": null },
+            { "label": "Port – Plant Transport (Import / Export)", "link": null },
+            { "label": "Project Cargo", "link": null },
+            { "label": "Reefer Cargo", "link": null },
+            { "label": "Bulk Cargo", "link": null },
+            { "label": "Oversized Cargo", "link": null },
+            { "label": "Hazardous Cargo", "link": null }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "Warehousing",
+          "itemsLayout": "wrap",
+          "items": [
+            { "label": "Bonded / National Warehouse", "link": null },
+            { "label": "Free Trade Zone", "link": null },
+            { "label": "Consolidation & Deconsolidation", "link": null },
+            { "label": "Reverse Logistics", "link": null },
+            { "label": "Storage & Distribution", "link": null }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "International Insurance",
+          "itemsLayout": "wrap",
+          "items": [
+            { "label": "Advisory and Coverage Plans", "link": null }
+          ]
+        }
+      ],
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": null,
+      "subDescription": null,
+      "button": { "text": "Get a Quote", "link": null }
+    },
+    {
+      "title": "Smart Supply Chain",
+      "description": "At B&B Global, we offer a complete supply chain management service, ensuring that every stage of your international operations is efficient, secure, measurable, and cost-effective.",
+      "innerCards": [
+        {
+          "type": "seeMore",
+          "title": null,
+          "itemsLayout": "column",
+          "items": [
+            { "label": "Solutions across the entire supply chain: from PO activation with foreign suppliers to final customer delivery.", "link": null },
+            { "label": "Professional management of Foreign Trade, International Logistics, and Import/Export Customs.", "link": null },
+            { "label": "Comprehensive control of international operations with a focus on time and cost optimization.", "link": null },
+            { "label": "Tariff Classification", "link": null },
+            { "label": "Drawbacks and Refunds", "link": null }
+          ]
+        }
+      ],
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": null,
+      "subDescription": "Efficiency redefined. Powered by B&B Global.",
+      "button": { "text": "Contact Us Now", "link": null }
+    },
+    {
+      "title": "Customer Experience",
+      "description": "With a strategic vision and a focus on delivering a positive experience, we design efficient solutions to optimize our clients’ operational management.",
+      "innerCards": null,
+      "featureCards": [
+        { "title": "KPIs & Solutions", "description": "To improve and provide quality information, anticipating client needs.", "image": "/kpis-soluciones.webp" },
+        { "title": "SMART", "description": "Methodology for setting goals and objectives.", "image": "/smart.webp" },
+        { "title": "Effective Communication", "description": "Enhancing proactivity, efficiency and empathy with our clients.", "image": "/comunicacion-eficaz.webp" },
+        { "title": "Feedback", "description": "Always aiming for continuous improvement.", "image": "/feedback.webp" }
+      ],
+      "projectCards": null,
+      "stepCards": null,
+      "subDescription": "Efficiency redefined. Powered by B&B Global",
+      "button": { "text": "Contact Us", "link": null }
+    },
+    {
+      "title": "Strategic Market Expansion",
+      "description": "Helping companies expand and thrive in international markets — we turn your journey into success.",
+      "innerCards": null,
+      "featureCards": null,
+      "stepCards": [
+        {
+          "number": "01",
+          "title": "Primary Research",
+          "description": [
+            "Annual data and statistics",
+            "Import projections",
+            "Product tax analysis"
+          ]
+        },
+        {
+          "number": "02",
+          "title": "General Research",
+          "note": "(Includes Primary Research)",
+          "description": [
+            "Information on main importers",
+            "Transport and full logistics cost",
+            "Information concerning relevant international fairs and events"
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Premium Research",
+          "note": "(Includes General Research)",
+          "description": [
+            "Competition insights and importer contacts",
+            "PESTEL strategic analysis (Political – Environmental – Health – Technological – Social – Legal)",
+            "SWOT analysis (Strengths, Weaknesses, Opportunities, Threats)"
+          ]
+        }
+      ],
+      "projectCards": null,
+      "subDescription": null,
+      "button": { "text": "Contact Us", "link": null }
+    },
+    {
+      "title": "Legal & Compliance Advisory",
+      "description": null,
+      "innerCards": [
+        {
+          "type": "accordion",
+          "title": "Legal Advisory",
+          "itemsLayout": "column",
+          "items": [
+            { "label": "Defense in customs proceedings and infringement cases", "link": null },
+            { "label": "Valuation and determination of goods’ origin", "link": null },
+            { "label": "Importer/Exporter registry management", "link": null },
+            { "label": "Proceedings, appeals, and refund claims", "link": null },
+            { "label": "In-house customs support (on-site customs clearance)", "link": null },
+            { "label": "Legal advisory in foreign trade and international transactions", "link": null }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "Compliance Advisory",
+          "itemsLayout": "column",
+          "items": [
+            { "label": "Design and implementation of integrity programs and tailored trainings", "link": null },
+            { "label": "External Compliance Officer service for independent oversight", "link": null },
+            { "label": "Policy development, implementation, and continuous monitoring", "link": null }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "AEO Certification",
+          "itemsLayout": "column",
+          "items": [
+            { "label": "Comprehensive, tailored advisory services", "link": null },
+            { "label": "Training programs and development of Security Manuals", "link": null },
+            { "label": "End-to-end management of the AEO certification process", "link": null },
+            { "label": "Methodology aligned with international standards and best practices", "link": null }
+          ]
+        }
+      ],
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": null,
+      "subDescription": null,
+      "button": { "text": "I Need Advice", "link": null }
+    },
+    {
+      "title": "Large-scale Projects",
+      "description": null,
+      "innerCards": null,
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": [
+        {
+          "name": "Los Molles Solar Park",
+          "capacityText": "Capacity:",
+          "capacity": "90 MW",
+          "location": "Mendoza, Argentina",
+          "description": "Successfully managed customs procedures and international logistics for more than 500 container shipments of panels.",
+          "image": "/parque-molles.webp"
+        },
+        {
+          "name": "Anchoris II Solar Park",
+          "capacityText": "Capacity:",
+          "capacity": "115 MW",
+          "location": "Mendoza, Argentina",
+          "description": "End-to-end coordination of customs procedures and release for 675 containers of trackers and panels.",
+          "image": "/parque-anchoris-ii.webp"
+        },
+        {
+          "name": "Anchoris IV Solar Park",
+          "capacityText": "Capacity:",
+          "capacity": "65 MW",
+          "location": "Mendoza, Argentina",
+          "description": "Expanding solar project in Luján de Cuyo: we managed international logistics and documentation for 390 containers of key installation equipment.",
+          "image": "/parque-anchoris-iv.webp"
+        },
+        {
+          "name": "San Juan Sur Photovoltaic Park",
+          "capacityText": "Capacity:",
+          "capacity": "156 MW",
+          "location": "San Juan, Argentina",
+          "description": "End-to-end import coordination of panels and essential equipment, powering the completion of San Juan’s energy park.",
+          "image": "/parque-sanjuansur.webp"
+        },
+        {
+          "name": "Zonda Wind Farm",
+          "capacityText": "Capacity:",
+          "capacity": "50 MW",
+          "location": "San Juan, Argentina",
+          "description": "Import operations and documentation successfully managed for a major provincial wind farm with 9 turbines of 5.5 MW.",
+          "image": "/parque-zonda.webp"
+        }
+      ],
+      "subDescription": null,
+      "button": null
+    }
+  ],
+  "por": [
+   {
+      "title": "Comprehensive Customs Management",
+      "description": "Somos Despachantes Aduaneiros. Oferecemos soluções que garantem eficiência e conformidade com normas internacionais em cada etapa do processo. Com nossa experiência, otimizamos suas operações, maximizando benefícios fiscais e minimizando tributarios operacionais.",
+      "innerCards": [
+        {
+          "type": "seeMore",
+          "title": null,
+          "itemsLayout": "twoColumns",
+          "items": [
+            { "label": "Despacho de Importação", "link": null },
+            { "label": "Despacho de Exportação", "link": null },
+            { "label": "Intervenções Prévias perante Órgãos Terceiros", "link": null },
+            { "label": "Admissões Temporárias, Prorrogações e Cancelamentos", "link": null },
+            { "label": "Classificação Tarifária", "link": null },
+            { "label": "Drawback e Restituições", "link": null },
+            { "label": "Regime de Reposição de Estoques", "link": null },
+            { "label": "Serviços em Zona Franca e Depósito Aduaneiro", "link": null },
+            { "label": "Armazenagem", "link": null },
+            { "label": "Consultoria Integral COMEX", "link": null },
+            { "label": "Assessoria em Classificação Tarifária e Conformidade Regulatória", "link": null }
+          ]
+        }
+      ],
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": null,
+      "subDescription": null,
+      "button": { "text": "Fale Conosco", "link": null }
+    },
+    {
+      "title": "Freight Forwarding",
+      "description": "Somos o Agente de Cargas ideal para gerenciar transporte multimodal internacional. Coordenamos cada aspecto do envio, trabalhando com uma rede global de parceiros e cuidando de toda a documentação necessária para atender às normas aduaneiras internacionais.",
+      "innerCards": [
+        {
+          "type": "accordion",
+          "title": "Cargas Internacionais",
+          "itemsLayout": "wrap",
+          "items": [
+            { "label": "Marítimo (FCL - LCL)", "link": null },
+            { "label": "Aéreo (PAX – CAO)", "link": null },
+            { "label": "Terrestre (FTL - LTL)", "link": null },
+            { "label": "Multimodal", "link": null },
+            { "label": "Consolidações Marítimas", "link": null },
+            { "label": "Consolidações Aéreas", "link": null },
+            { "label": "Carga geral, de projeto, refrigerada (reefer), a granel, sobredimensionada, perigosa", "link": null }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "Logística Doméstica",
+          "itemsLayout": "wrap",
+          "items": [
+            { "label": "Carga Geral (Caminhão Completo / Carga Solta)", "link": null },
+            { "label": "Transporte Porto – Planta (Importação / Exportação)", "link": null },
+            { "label": "Carga de Projeto", "link": null },
+            { "label": "Carga Refrigerada (Reefer)", "link": null },
+            { "label": "Carga a Granel", "link": null },
+            { "label": "Carga Sobredimensionada", "link": null },
+            { "label": "Carga Perigosa", "link": null }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "Armazenagem",
+          "itemsLayout": "wrap",
+          "items": [
+            { "label": "Depósito Aduaneiro / Nacional", "link": null },
+            { "label": "Zona Franca", "link": null },
+            { "label": "Consolidação e Desconsolidação", "link": null },
+            { "label": "Logística Reversa", "link": null },
+            { "label": "Armazenagem e Distribuição", "link": null }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "Seguros Internacionais",
+          "itemsLayout": "wrap",
+          "items": [
+            { "label": "Assessoria e planos de cobertura", "link": null }
+          ]
+        }
+      ],
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": null,
+      "subDescription": null,
+      "button": { "text": "Peça uma Cotação", "link": null }
+    },
+    {
+      "title": "Smart Supply Chain",
+      "description": "Na B&B Global, oferecemos um serviço completo de gestão da cadeia de suprimentos, garantindo que cada etapa das suas operações internacionais seja eficiente, segura, mensurável e rentável.",
+      "innerCards": [
+        {
+          "type": "seeMore",
+          "title": null,
+          "itemsLayout": "column",
+          "items": [
+            { "label": "Serviço E2E de Supply Chain.", "link": null },
+            { "label": "Soluções para toda a cadeia: da ativação de POs com fornecedores ao exterior até a entrega ao cliente final.", "link": null },
+            { "label": "Gestão profissional de Comércio Exterior, Logística Internacional e aduana de exportação/importação.", "link": null },
+            { "label": "Controle integral das operações internacionais com foco em tempo e custos.", "link": null },
+            { "label": "Classificação Tarifária", "link": null },
+            { "label": "Drawback e Restituições", "link": null }
+          ]
+        }
+      ],
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": null,
+      "subDescription": "Otimize sua Supply Chain com a B&B!",
+      "button": { "text": "Fale Conosco Agora", "link": null }
+    },
+    {
+      "title": "Customer Experience",
+      "description": "Com visão estratégica e foco em oferecer uma experiência positiva, desenhamos soluções eficientes para otimizar a gestão operacional dos nossos clientes.",
+      "innerCards": null,
+      "featureCards": [
+        { "title": "KPIs e Soluções", "description": "Para melhorar e fornecer informação de qualidade, antecipando as necessidades do cliente.", "image": "/kpis-soluciones.webp" },
+        { "title": "SMART", "description": "Metodologia para definição de metas e objetivos.", "image": "/smart.webp" },
+        { "title": "Comunicação Eficaz", "description": "Ampliando proatividade, eficiência e empatia com nossos clientes.", "image": "/comunicacion-eficaz.webp" },
+        { "title": "Feedback", "description": "Procurando melhora continua.", "image": "/feedback.webp" }
+      ],
+      "projectCards": null,
+      "stepCards": null,
+      "subDescription": "Otimize suas operações com a B&B Global!",
+      "button": { "text": "Fale Conosco", "link": null }
+    },
+    {
+      "title": "Strategic Market Expansion",
+      "description": "Para empresas que procuram expandir e comercializar seus produtos nos mercados internacionais. Nosso propósito é transformar seu processo de globalização em um caso de sucesso.",
+      "innerCards": null,
+      "featureCards": null,
+      "stepCards": [
+        {
+          "number": "01",
+          "title": "Pesquisa Primária",
+          "description": [
+            "Dados e estatísticas anuais",
+            "Projeções de importação",
+            "Análise tributária do produto"
+          ]
+        },
+        {
+          "number": "02",
+          "title": "Pesquisa Geral",
+          "note": "(Inclui Pesquisa Primária)",
+          "description": [
+            "Informações sobre principais importadores",
+            "Transporte e custo logístico integral",
+            "Lista de feiras e exposições relevantes"
+          ]
+        },
+        {
+          "number": "03",
+          "title": "Pesquisa Premium",
+          "note": "(Inclui Pesquisa Geral)",
+          "description": [
+            "Informações de concorrência e contatos de importadores",
+            "Análise estratégica PESTEL (Político – Ambiental – Saúde – Tecnológico – Social – Legal)",
+            "Análise SWOT (Forças, Fraquezas, Oportunidades, Ameaças)"
+          ]
+        }
+      ],
+      "projectCards": null,
+      "subDescription": null,
+      "button": { "text": "Fale Conosco", "link": null }
+    },
+    {
+      "title": "Legal & Compliance Advisory",
+      "description": null,
+      "innerCards": [
+        {
+          "type": "accordion",
+          "title": "Assessoria Jurídica",
+          "itemsLayout": "column",
+          "items": [
+            { "label": "Defesa em processos e infrações aduaneiras", "link": null },
+            { "label": "Valoração e origem de mercadorias", "link": null },
+            { "label": "Alta de Importadores/Exportadores", "link": null },
+            { "label": "Procedimentos, impugnações e repetições", "link": null },
+            { "label": "Aduana domiciliária (desembaraço in-house)", "link": null },
+            { "label": "Assessoria jurídica em comércio exterior", "link": null }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "Assessoria em Compliance",
+          "itemsLayout": "column",
+          "items": [
+            { "label": "Programa de integridade e treinamentos", "link": null },
+            { "label": "Serviço de Compliance Officer externo", "link": null },
+            { "label": "Implementação e acompanhamento de políticas", "link": null }
+          ]
+        },
+        {
+          "type": "accordion",
+          "title": "Certificação OEA",
+          "itemsLayout": "column",
+          "items": [
+            { "label": "Assessoria integral e personalizada", "link": null },
+            { "label": "Treinamento e desenvolvimento de Manuais de Segurança", "link": null },
+            { "label": "Gestão completa do processo de certificação OEA", "link": null },
+            { "label": "Metodologia alinhada a normas internacionais", "link": null }
+          ]
+        }
+      ],
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": null,
+      "subDescription": null,
+      "button": { "text": "Preciso de Assessoria", "link": null }
+    },
+    {
+      "title": "Large-scale Projects",
+      "description": null,
+      "innerCards": null,
+      "featureCards": null,
+      "stepCards": null,
+      "projectCards": [
+        {
+          "name": "Parque Solar Los Molles",
+          "capacityText": "Capacidade:",
+          "capacity": "90 MW",
+          "location": "Mendoza, Argentina",
+          "description": "Coordenamos a Gestão Aduaneira e a logística internacional de mais de 500 contêineres de painéis.",
+          "image": "/parque-molles.webp"
+        },
+        {
+          "name": "Parque Solar Anchoris II",
+          "capacityText": "Capacidade:",
+          "capacity": "115 MW",
+          "location": "Mendoza, Argentina",
+          "description": "Coordenamos a gestão aduaneira e a liberação de 675 contêineres de trackers e painéis.",
+          "image": "/parque-anchoris-ii.webp"
+        },
+        {
+          "name": "Parque Solar Anchoris IV",
+          "capacityText": "Capacidade:",
+          "capacity": "65 MW",
+          "location": "Mendoza, Argentina",
+          "description": "Projeto solar em expansão localizado em Luján de Cuyo. Gerenciamos a logística internacional e a documentação de 390 contêineres com equipamentos-chave para a instalação.",
+          "image": "/parque-anchoris-iv.webp"
+        },
+        {
+          "name": "Parque Fotovoltaico San Juan Sur",
+          "capacityText": "Capacidade:",
+          "capacity": "156 MW",
+          "location": "San Juan, Argentina",
+          "description": "Gerenciamos a importação de painéis e equipamentos críticos para este parque concluído, fortalecendo a infraestrutura energética de San Juan.",
+          "image": "/parque-sanjuansur.webp"
+        },
+        {
+          "name": "Parque Eólico Zonda",
+          "capacityText": "Capacidade:",
+          "capacity": "50 MW",
+          "location": "San Juan, Argentina",
+          "description": "Apoiamos as operações de importação e a gestão documental para um dos maiores parques eólicos da província, composto por 9 aerogeradores de 5,5 MW cada.",
+          "image": "/parque-zonda.webp"
+        }
+      ],
+      "subDescription": null,
+      "button": null
+    }
+  ] 
+
+}

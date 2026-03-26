@@ -1,0 +1,119 @@
+{
+  "es": {
+    "form": {
+      "title": "Contacto",
+      "subtitle": "Complete los datos",
+      "name": "Nombre",
+      "lastName": "Apellido",
+      "email": "Email",
+      "phone": "Teléfono",
+      "message": "Mensaje",
+      "company": "Empresa (No excluyente)",
+      "service": "Servicio",
+      "upload": "Adjuntar o arrastrar archivo",
+      "attach": "ADJUNTAR",
+      "submit": "CONTÁCTANOS",
+      "benefitsTitle": "Beneficios B&B Global",
+      "benefits": [
+        "Medicina Prepaga",
+        "Días Libres B&B",
+        "Capacitaciones in House",
+        "Plan de Desarrollo Profesional",
+        "Programa de Referidos",
+        "Eventos corporativos y After Office",
+        "Plan de carrera Interno",
+        "Modalidad Híbrida de trabajo",
+        "Licencia por Paternidad Extendida",
+        "Programa de Wellness - Desayuno Saludable - Pase libre para gimnasio SportClub con gran descuento",
+        "Descuentos en Alimentos y Bebidas de marcas reconocidas",
+        "Obsequios de cumpleaños en fechas especiales"
+      ]
+    },
+     "cta":{
+      "title": "Sumate al Team B&B Global",
+      "text": "Si sos una persona apasionada por los desafíos, con un enfoque dinámico y colaborativo, que valora el crecimiento profesional y personal a través del aprendizaje continuo ¡B&B Global es tu lugar! Envíanos tu CV a",
+      "email": "empleos@bybglobalcorp.com",
+      "envioMail": "/es/enviodatosCV",
+      "button1": "Envianos tu Curriculum!",
+      "button2": "MIRÁ NUESTRAS BÚSQUEDAS ACTIVAS!"
+    }
+  },
+  "en": {
+    "form": {
+      "title": "Contact",
+      "subtitle": "Please complete the form",
+      "name": "Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "message": "Message",
+      "company": "Company (Not exclusive)",
+      "service": "Service",
+      "upload": "Attach or drag file",
+      "attach": "ATTACH",
+      "submit": "CONTACT US",
+      "benefitsTitle": "B&B Global – Benefit",
+      "benefits": [
+        "Healthcare Plan",
+        "Internal Training Programs",
+        "Referral Program",
+        "Internal Career Plan",
+        "Extended Parental Leave",
+        "Enjoy discounts on food and beverages from leading brands.",
+        "B&B Paid Time Off (PTO)",
+        "Career Development Plan",
+        "Corporate Events and After-Work Socials",
+        "Hybrid Work Model",
+        "Wellness Program: Healthy Breakfast and Free Gym Pass at SportClub with Significant Discount",
+        "Birthday and Special Occasion Gifts"     
+        ]
+    },
+    "cta": {
+      "title": "Be part of the B&B Global Team",
+      "text": "If you are a person passionate about challenges, with a dynamic and collaborative approach, who values professional and personal growth through continuous learning, B&B Global is your place! Send us your CV to",
+      "email": "empleos@bybglobalcorp.com",
+      "envioMail": "/en/enviodatosCV",
+      "button1": "Send us your resume!",
+      "button2": "CHECK OUT OUR ACTIVE SEARCHES!"
+    }
+  },
+  "por": {
+    "form": {
+      "title": "Contato",
+      "subtitle": "Preencha os dados",
+      "name": "Nome",
+      "lastName": "Sobrenome",
+      "email": "Email",
+      "phone": "Telefone",
+      "message": "Mensagem",
+      "company": "Empresa (Não exclusivo)",
+      "service": "Serviço",
+      "upload": "Anexar ou arrastar arquivo",
+      "attach": "ANEXAR",
+      "submit": "CONTATE-NOS",
+      "benefitsTitle": "Benefícios Global B&B",
+      "benefits": [
+        "Plano de saude",
+        "Capacitações In House",
+        "Programa de referência",
+        "Plano de carreira interna",
+        "Licença paternidade prolongada",
+        "Descontos em alimentos e bebidas de marcas reconhecidas.",
+        "Dias de folga B&B",
+        "Plano de desenvolvimento profissional",
+        "Eventos corporativos",
+        "Modalidade de trabalho híbrido",
+        "Programa de Bem-estar, Café da manhã saudável, passe livre para academia Sportclub com um ótimo desconto",
+        "Presente de aniversário e ocasiões especiais"     
+        ]
+    },
+    "cta": {
+      "title": "Trabalhe conosco",
+      "text": "- Se você é uma pessoa apaixonada por desafios, com uma abordagem dinâmica e colaborativa, que valoriza o crescimento profissional e pessoal através do aprendizado contínuo, a B&B Global é o seu lugar! Envie-nos seu CV para",
+      "email": "empleos@bybglobalcorp.com",
+      "envioMail": "/por/enviodatosCV",
+      "button1": "Envie-nos seu currículo!",
+      "button2": "VEJA NOSSAS BUSCAS ATIVAS!"
+    }
+  }
+}

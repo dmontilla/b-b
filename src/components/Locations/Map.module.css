@@ -1,0 +1,60 @@
+.map {
+  height: 100%;
+  width: 100%;
+  border-radius: 8px;
+}
+
+.popupContainer {
+  width: 377px;
+  min-height: 138px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border-radius: 10px;
+  border-width: 3px;
+  padding: 20px;
+  background: #ecfff5;
+  border: 3px solid #91ffcb;
+  box-sizing: border-box;
+}
+
+h6.title {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 32px;
+  text-align: start;
+  color: #082d5b;
+  margin: 0px;
+}
+
+p.subtitle {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 32px;
+  color: #082d5b;
+  margin: 0px;
+}
+
+a.button {
+  font-weight: 700;
+  font-size: 15px;
+  line-height: 21px;
+  color: #082d5b;
+  width: 100%;
+  text-align: end;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+a.button svg path {
+  stroke: #082d5b;
+}
+
+@media (max-width: 900px) {
+  .popupContainer {
+    width: 250px;
+    height: 170px;
+  }
+}

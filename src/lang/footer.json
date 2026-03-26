@@ -1,0 +1,155 @@
+{
+  "es": {
+    "footer": {
+      "links": [
+        {
+          "label": "Inicio",
+          "link": "/es/"
+        },
+        {
+          "label": "Somos B&B",
+          "link": "/es/somos-bb/about-us"
+        },
+        {
+          "label": "Servicios",
+          "link": "/es/services"
+        },
+        {
+          "label": "Redes",
+          "link": null
+        },
+        {
+          "label": "Tracking",
+          "link": "https://tracking.bybglobalcorp.com/Login.aspx"
+        },
+        {
+          "label": "Área interna",
+          "link": null
+        }
+      ],
+      "contact": {
+        "title": "Contacto",
+        "contact": [
+          {
+            "label": "Casa central",
+            "content": "Ciudad Autónoma de Buenos Aires, Argentina"
+          },
+          {
+            "label": "Teléfono",
+            "content": "011 4103 4200"
+          }
+        ],
+        "email": "info@bybglobalcorp.com"
+      },
+      "form": {
+        "name": "Nombre y Apellido",
+        "email": "Email",
+        "phone": "Teléfono",
+        "sendButton": "Enviar"
+      },
+      "copy": "© 2023 B&B. Todos los derechos reservados."
+    }
+  },
+  "en": {
+    "footer": {
+      "links": [
+        {
+          "label": "Home",
+          "link": "/en/"
+        },
+        {
+          "label": "About us",
+          "link": "/en/somos-bb/about-us"
+        },
+        {
+          "label": "Services",
+          "link": "/en/services"
+        },
+        {
+          "label": "Networks",
+          "link": null
+        },
+        {
+          "label": "Tracking",
+          "link": "https://tracking.bybglobalcorp.com/Login.aspx"
+        },
+        {
+          "label": "Internal area",
+          "link": null
+        }
+      ],
+      "contact": {
+        "title": "Contact",
+        "contact": [
+          {
+            "label": "Head office",
+            "content": "Buenos Aires City, Argentina"
+          },
+          {
+            "label": "Phone",
+            "content": "+549 11 4103 4200"
+          }
+        ],
+        "email": "comercial@bybglobalcorp.com"
+      },
+      "form": {
+        "name": "Name and Surname",
+        "email": "Email",
+        "phone": "Phone",
+        "sendButton": "Send"
+      },
+      "copy": "© 2023 B&B. All rights reserved."
+    }
+  },
+  "por": {
+    "footer": {
+      "links": [
+        {
+          "label": "Início",
+          "link": "/por/"
+        },
+        {
+          "label": "Sobre nós",
+          "link": "/por/somos-bb/about-us"
+        },
+        {
+          "label": "Serviços",
+          "link": "/por/services"
+        },
+        {
+          "label": "Redes",
+          "link": null
+        },
+        {
+          "label": "Rastreamento",
+          "link":  "https://tracking.bybglobalcorp.com/Login.aspx"
+        },
+        {
+          "label": "Área interna",
+          "link": null
+        }
+      ],
+      "contact": {
+        "title": "Contato",
+        "contact": [
+          {
+            "label": "Sede",
+            "content": "Buenos Aires, Argentina"
+          },
+          {
+            "label": "Telefone",
+            "content": "+549 11 4103 4200"
+          }
+        ],
+        "email": "comercial@bybglobalcorp.com"
+      },
+      "form": {
+        "name": "Nome e Sobrenome",
+        "email": "Email",
+        "phone": "Telefone",
+        "sendButton": "Enviar"
+      },
+      "copy": "© 2023 B&B. Todos os direitos reservados."
+    }
+  }
+}
