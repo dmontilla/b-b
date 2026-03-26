@@ -53,14 +53,6 @@ const Contact = () => {
 
           <Box className={styles.ctaButtonBackground}>
           <Link
-            href= {data?.cta.envioMail}
-            rel="noopener noreferrer nofollow"
-          >
-            <Button variant="contained" className={styles.ctaButton}>
-              {data?.cta.button1}
-            </Button>
-          </Link>
-          <Link
             href="https://www.halaxia.com/empresa/bb-global"
             target="_blank"
             rel="noopener noreferrer nofollow"

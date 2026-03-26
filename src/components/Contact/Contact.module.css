@@ -306,20 +306,19 @@ button.submitButton {
 
 .ctaButtonBackground {
   width: 600px;
-  height: 120px;
+  height: 80px;
   right: -61px;
   bottom: 40px;
   border-radius: 15px;
   background: #ffffff;
   position: absolute;
   display: flex;
-  justify-content: end;
+  justify-content: center;
   align-items: center;
   flex-direction: column;
   flex: 1;
   padding: 20px;
   gap: 14px;
-  
 }
 
 .ctaButton {
