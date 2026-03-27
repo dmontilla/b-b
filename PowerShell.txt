@@ -1,3 +1,0 @@
-$env:NODE_ENV='production'
- 
-& node ".\.next\standalone\server.js" -p 3000 -H 127.0.0.1
