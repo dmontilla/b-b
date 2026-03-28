@@ -1,19 +1,16 @@
 "use client";
-import React, { useEffect } from "react";
+import React, { useEffect, useRef } from "react";
 import { useSearchParams } from "next/navigation";
-import styles from "./Services.module.css";
-import { Box, Button, Container, useMediaQuery, useTheme } from "@mui/material";
 import ExpandableCard from "../ExpandableCard/ExpandableCard";
 import services from "@/lang/services.json";
 import InnerCard from "../ExpandableCard/InnerCard";
 import { useLang } from "@/contexts/LangContext";
 import Link from "next/link";
-import Bullet from "../icons/Bullet";
+import { CheckCircle2, ChevronLeft, ChevronRight } from "lucide-react";
 import FeatureCard from "../ExpandableCard/FeatureCard";
 import Image from "next/image";
 import StepCard from "../ExpandableCard/StepCard";
 import ProjectCard from "../ExpandableCard/ProjectCard";
-import { ExpandMore } from "@mui/icons-material";
 
 /** Tipos mínimos */
 type LangJsonKey = "es" | "en" | "por";
@@ -58,7 +55,7 @@ const Services: React.FC = () => {
   /** Mapeo fijo al JSON: es/en/por */
   const map: Record<"es" | "en" | "por", LangJsonKey> = { es: "es", en: "en", por: "por" };
   const key: LangJsonKey = map[raw];
-  
+
   /** Lista de servicios del idioma */
   const langServices: ServiceSection[] =
     (services as Record<LangJsonKey, ServiceSection[]>)[key] ?? [];
@@ -67,6 +64,9 @@ const Services: React.FC = () => {
   const [expandedId, setExpandedId] = React.useState<string | null>(null);
 
   const searchParams = useSearchParams();
+
+  /** ref map for project card scroll containers */
+  const scrollRefs = useRef<Record<string, HTMLDivElement | null>>({});
 
   /** 1) Abrir por URL (?expanded=...) — tolera ?expanded=legales&compliance */
   useEffect(() => {
@@ -90,34 +90,30 @@ const Services: React.FC = () => {
   useEffect(() => {
     if (!expandedId) return;
     const t = setTimeout(() => {
-      // Tomamos el acordeón expandido por clase de MUI
-      const el = document.querySelector(".MuiAccordion-root.Mui-expanded") as HTMLElement | null;
+      const el = document.getElementById(expandedId) as HTMLElement | null;
       if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
-    }, 450); // leve delay para dejar terminar la animación
+    }, 450);
     return () => clearTimeout(t);
   }, [expandedId]);
 
-  const theme = useTheme();
-  const isMobile = useMediaQuery(theme.breakpoints.down("md"));
-
   return (
-    <Container className={`${styles.container} ${styles.withAppBarOffset}`}>
-      <Box className={styles.background}>
+    <div className="min-h-screen bg-surface pt-20 md:pt-24">
+      <div className="max-w-5xl mx-auto px-4 md:px-8 py-8 flex flex-col gap-4">
         {langServices.map((service) => {
           const s = slugOf(service.title);
-          
+
           const seeMoreCards = (service.innerCards ?? []).filter(c => !!(c?.description || c?.image || c?.button));
-          //const hasSeeMore = !!(c.description || c.image || c.button);
 
           return (
             <ExpandableCard
               key={service.title}
+              id={s}
               title={service.title}
               expanded={expandedId === s}
               onOpen={() => {
                 setExpandedId(s);
                 const params = new URLSearchParams(window.location.search);
-                params.set("expanded", s); // siempre guardamos slug
+                params.set("expanded", s);
                 window.history.replaceState({}, "", `?${params.toString()}`);
               }}
               onClose={() => {
@@ -128,258 +124,274 @@ const Services: React.FC = () => {
               }}
             >
               {service.description && (
-                <p className={styles.description}>{service.description}</p>
+                <p className="font-body text-on-surface-variant leading-relaxed">
+                  {service.description}
+                </p>
               )}
 
-              {/* ----- Desktop: innerCards ----- */}
-              {!isMobile &&  service.innerCards?.map((card, index) => {
+              {/* ----- innerCards (non-seeMore) ----- */}
+              {service.innerCards?.map((card, index) => {
                 const hasItems = Array.isArray(card.items) && card.items.length > 0;
 
-                if(service.title == "Customer Experience") return null;
+                if (service.title === "Customer Experience") return null;
 
-                return (
-                  
-                    <InnerCard key={index} title={card.title ?? undefined} type={card.type ?? undefined}>
-                    {card.title && <h3 className={styles.innerCardTitle}>{card.title}</h3>}
-
-                    {hasItems && (
-                      <Box
-                        className={
-                          card.itemsLayout === "twoColumns"? styles.itemsContainerTwoColumns
-                            : card.itemsLayout === "wrap"? styles.itemsContainerWrap
-                            : styles.itemsContainerColumn
-                        }
-                      >
-                        {card.items!.map((item, itemIndex) => (
-                          <Box key={itemIndex} className={styles.itemContainer}>
-                            <Bullet className={styles.bullet} />
-                            {item.link ? (
-                              <Link href={item.link} className={styles.item}>
-                                {item.label}
-                              </Link>
-                            ) : (
-                              <p className={styles.item}>{item.label}</p>
-                            )}
-                          </Box>
-                        ))}
-                      </Box>
-                    )}
-                  
-                  </InnerCard>
-                );
-              })}
-
-              {/* ----- Mobile: innerCards ----- */}
-              {isMobile && !seeMoreCards && service.innerCards?.map((card, index) => {
-                const hasItems = Array.isArray(card.items) && card.items.length > 0;
-
-                if(service.title == "Customer Experience") return null;
+                const itemsClass =
+                  card.itemsLayout === "twoColumns"
+                    ? "grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-2 w-full"
+                    : card.itemsLayout === "wrap"
+                    ? "flex flex-wrap gap-x-5 gap-y-2"
+                    : "flex flex-col gap-2";
 
                 return (
                   <InnerCard key={index} title={card.title ?? undefined} type={card.type ?? undefined}>
+                    {card.title && (
+                      <h3 className="font-headline text-xl font-bold text-primary">
+                        {card.title}
+                      </h3>
+                    )}
+
                     {hasItems && (
-                      <Box
-                        className={
-                          card.itemsLayout === "twoColumns"
-                            ? styles.itemsContainerTwoColumns
-                            : card.itemsLayout === "wrap"
-                            ? styles.itemsContainerWrap
-                            : styles.itemsContainerColumn
-                        }
-                      >
+                      <div className={itemsClass}>
                         {card.items!.map((item, itemIndex) => (
-                          <Box key={itemIndex} className={styles.itemContainer}>
-                            <Bullet className={styles.bullet} />
+                          <div key={itemIndex} className="flex gap-2 items-start">
+                            <CheckCircle2
+                              size={16}
+                              className="text-secondary mt-0.5 shrink-0"
+                            />
                             {item.link ? (
-                              <Link href={item.link} className={styles.item}>
+                              <Link
+                                href={item.link}
+                                className="text-on-surface text-sm leading-relaxed hover:text-secondary transition-colors"
+                              >
                                 {item.label}
                               </Link>
                             ) : (
-                              <p className={styles.item}>{item.label}</p>
+                              <p className="text-on-surface text-sm leading-relaxed">
+                                {item.label}
+                              </p>
                             )}
-                          </Box>
+                          </div>
                         ))}
-                      </Box>
+                      </div>
                     )}
-
-                   {/*  {hasSeeMore && (
-                      <FeatureCard>
-                       <Box className={styles.featureCardContainer}>
-                        {card.image && (
-                          <Image
-                            src={card.image}
-                            alt={card.title ?? "image"}
-                            width={100}
-                            height={100}
-                            className={styles.featureCardImage}
-                          />
-                        )}
-                        {card.description && (
-                          <p className={styles.featureCardDescription}>{card.description}</p>
-                        )}
-                        {card.button && (
-                          <Link className={styles.buttonLink} href={card.button.link}>
-                            <Button variant="contained" className={styles.innerButton}>
-                              {card.button.text}
-                            </Button>
-                          </Link>
-                        )}
-                        </Box>
-                      </FeatureCard>
-                    )} */}
                   </InnerCard>
                 );
               })}
 
+              {/* ----- seeMore cards (feature-style) ----- */}
               {seeMoreCards.length > 0 && (
                 <FeatureCard>
-                 
                   {seeMoreCards.map((card, index) => (
-                    <Box key={index} className={styles.featureCardContainer}>
+                    <div
+                      key={index}
+                      className="flex flex-col items-center gap-3 text-center"
+                    >
                       {card.image && (
                         <Image
                           src={card.image}
                           alt={card.title ?? "image"}
                           width={100}
                           height={100}
-                          className={styles.featureCardImage}
+                          className="w-16 h-16 object-contain"
                         />
                       )}
-                         {card.title && <h3 className={styles.innerCardTitle}>{card.title}</h3>}
-                        
-                        {card.description && (
-                        <p className={styles.featureCardDescription}>{card.description}</p>
+                      {card.title && (
+                        <h3 className="font-headline font-bold text-primary text-sm">
+                          {card.title}
+                        </h3>
+                      )}
+                      {card.description && (
+                        <p className="text-xs text-on-surface-variant">
+                          {card.description}
+                        </p>
                       )}
                       {card.button && (
-                        <Link className={styles.buttonLink} href={card.button.link}>
-                          <Button variant="contained" className={styles.innerButton}>
+                        <Link href={card.button.link}>
+                          <button className="inline-flex items-center gap-2 bg-primary-container text-white rounded-full px-6 py-2.5 font-bold text-sm mt-2">
                             {card.button.text}
-                          </Button>
+                          </button>
                         </Link>
                       )}
-                    </Box>
-                  ))}   
+                    </div>
+                  ))}
                 </FeatureCard>
               )}
-
 
               {/* ----- Feature Cards ----- */}
               {service.featureCards && service.featureCards.length > 0 && (
                 <FeatureCard>
                   {service.featureCards.map((card, index) => (
-                    <Box key={index} className={styles.featureCardContainer}>
+                    <div
+                      key={index}
+                      className="flex flex-col items-center gap-3 text-center"
+                    >
                       {card.image && (
                         <Image
                           src={card.image}
                           alt={card.title ?? "feature"}
                           width={100}
                           height={100}
-                          className={styles.featureCardImage}
+                          className="w-16 h-16 object-contain"
                         />
                       )}
-                      {card.title && <h3 className={styles.innerCardTitle}>{card.title}</h3>}
-                      {card.description && (
-                        <p className={styles.featureCardDescription}>{card.description}</p>
+                      {card.title && (
+                        <h3 className="font-headline font-bold text-primary text-sm">
+                          {card.title}
+                        </h3>
                       )}
-                    </Box>
+                      {card.description && (
+                        <p className="text-xs text-on-surface-variant">
+                          {card.description}
+                        </p>
+                      )}
+                    </div>
                   ))}
                 </FeatureCard>
               )}
 
               {/* ----- Step Cards ----- */}
               {service.stepCards && service.stepCards.length > 0 && (
-                <Box className={styles.stepCardsContainer}>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6 py-4">
                   {service.stepCards.map((card, index) => (
                     <StepCard key={index}>
-                      <Box display="flex" justifyContent="start" alignItems="center" gap="10px">
-                        {card.number && <p className={styles.stepCardNumber}>{card.number}</p>}
-                        {card.title && <h3 className={styles.stepCardTitle}>{card.title}</h3>}
-                      </Box>
-                      {card.note && <p className={styles.stepCardNotes}>{card.note}</p>}
-                      {card.description?.map((descr, i) => (
-                        <p className={styles.stepCardDescription} key={i}>{descr}</p>
-                      ))}
+                      <div className="flex items-center gap-3">
+                        {card.number && (
+                          <p className="font-headline text-4xl font-black text-secondary-fixed">
+                            {card.number}
+                          </p>
+                        )}
+                        {card.title && (
+                          <h3 className="font-headline font-bold text-white">
+                            {card.title}
+                          </h3>
+                        )}
+                      </div>
+                      {card.note && (
+                        <p className="bg-white/10 rounded-lg px-3 py-2 text-xs text-secondary-fixed">
+                          {card.note}
+                        </p>
+                      )}
+                      {card.description && (
+                        <div className="space-y-1">
+                          {card.description.map((descr, i) => (
+                            <p
+                              key={i}
+                              className="text-sm text-on-primary-container flex gap-2"
+                            >
+                              <span className="mt-1.5 shrink-0 w-1.5 h-1.5 rounded-full bg-secondary-fixed inline-block" />
+                              {descr}
+                            </p>
+                          ))}
+                        </div>
+                      )}
                     </StepCard>
                   ))}
-                </Box>
+                </div>
               )}
 
               {/* ----- Project Cards ----- */}
               {service.projectCards && service.projectCards.length > 0 && (
-                <>
-                  <Box className={styles.projectCardsContainer}>
+                <div className="space-y-3">
+                  <div
+                    ref={(el) => { scrollRefs.current[s] = el; }}
+                    className="flex gap-6 overflow-x-auto pb-4 snap-x [scrollbar-width:none] [-ms-overflow-style:none] [&::-webkit-scrollbar]:hidden"
+                  >
                     {service.projectCards.map((card, index) => (
                       <ProjectCard key={index}>
-                        <Box className={styles.projectCardContent}>
-                          {card.name && <p className={styles.projectCardItem}>{card.name}</p>}
-                          {card.capacity && (
-                            <Box display="flex" gap="10px">
-                              <p className={styles.projectCardItem}>{card.capacityText}</p>
-                              <p className={styles.projectCardCapacity}>{card.capacity}</p>
-                            </Box>
-                          )}
-                          {card.location && <p className={styles.projectCardItem}>{card.location}</p>}
-                          {card.description && (
-                            <p className={styles.projectCardDescription}>{card.description}</p>
-                          )}
-                        </Box>
                         {card.image && (
                           <Image
                             src={card.image}
                             alt={card.name ?? "project"}
                             width={1000}
                             height={1000}
-                            className={styles.projectCardImage}
+                            className="w-full h-48 object-cover"
                           />
                         )}
+                        <div className="p-5 space-y-2 flex flex-col flex-1">
+                          {card.name && (
+                            <p className="font-headline font-bold text-primary">
+                              {card.name}
+                            </p>
+                          )}
+                          {card.capacity && (
+                            <div className="flex gap-2 items-center">
+                              <p className="text-xs text-on-surface-variant">
+                                {card.capacityText}
+                              </p>
+                              <p className="text-xs text-on-surface-variant font-semibold">
+                                {card.capacity}
+                              </p>
+                            </div>
+                          )}
+                          {card.location && (
+                            <p className="text-xs text-on-surface-variant">
+                              {card.location}
+                            </p>
+                          )}
+                          {card.description && (
+                            <p className="text-sm text-on-surface-variant">
+                              {card.description}
+                            </p>
+                          )}
+                        </div>
                       </ProjectCard>
                     ))}
-                  </Box>
+                  </div>
 
-                  {/* Controles de scroll horizontal */}
-                  <Box className={styles.proyectsControls}>
-                    <ExpandMore
-                      viewBox="0 0 24 24"
-                      color="secondary"
-                      className={styles.proyectsScrollButtonLeft}
+                  {/* Scroll controls */}
+                  <div className="flex justify-center gap-3">
+                    <button
                       aria-label="Scroll left"
                       onClick={() => {
-                        const container = document.querySelector(`.${styles.projectCardsContainer}`);
-                        if (container) (container as HTMLElement).scrollBy({ left: -260, behavior: "smooth" });
+                        const container = scrollRefs.current[s];
+                        if (container) container.scrollBy({ left: -260, behavior: "smooth" });
                       }}
-                    />
-                    <ExpandMore
-                      color="secondary"
-                      className={styles.proyectsScrollButtonRight}
+                      className="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-secondary hover:bg-surface-container-low transition-colors"
+                    >
+                      <ChevronLeft size={20} />
+                    </button>
+                    <button
                       aria-label="Scroll right"
                       onClick={() => {
-                        const container = document.querySelector(`.${styles.projectCardsContainer}`);
-                        if (container) (container as HTMLElement).scrollBy({ left: 260, behavior: "smooth" });
+                        const container = scrollRefs.current[s];
+                        if (container) container.scrollBy({ left: 260, behavior: "smooth" });
                       }}
-                    />
-                  </Box>
-                </>
+                      className="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-secondary hover:bg-surface-container-low transition-colors"
+                    >
+                      <ChevronRight size={20} />
+                    </button>
+                  </div>
+                </div>
               )}
 
+              {/* ----- Sub-description + CTA button ----- */}
               {(service.subDescription || service.button) && (
-                <Box className={styles.buttonContainer}>
+                <div className="flex flex-col items-center gap-5 pt-2 w-full">
                   {service.subDescription && (
-                    <p className={styles.subDescription}>{service.subDescription}</p>
+                    <p className="font-body font-semibold text-base text-on-surface text-center leading-relaxed">
+                      {service.subDescription}
+                    </p>
                   )}
                   {service.button && (
-                    <Link className={styles.buttonLink} href={service.button.link? `${service.button.link}?service=${encodeURIComponent(service.title)}`: "#"}>
-                      <Button variant="contained" className={styles.innerButton}>
+                    <Link
+                      href={
+                        service.button.link
+                          ? `${service.button.link}?service=${encodeURIComponent(service.title)}`
+                          : "#"
+                      }
+                    >
+                      <button className="inline-flex items-center gap-2 bg-primary-container text-white rounded-full px-6 py-2.5 font-headline font-bold text-sm">
                         {service.button.text}
-                      </Button>
+                      </button>
                     </Link>
                   )}
-                </Box>
+                </div>
               )}
             </ExpandableCard>
           );
         })}
-      </Box>
-    </Container>
+      </div>
+    </div>
   );
 };
 

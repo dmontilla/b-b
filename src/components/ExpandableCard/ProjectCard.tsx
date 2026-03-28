@@ -1,8 +1,11 @@
-import { Box } from "@mui/material";
 import { ReactNode } from "react";
-import styles from "./Cards.module.css";
 
 const ProjectCard = ({ children }: { children: ReactNode }) => {
-  return <Box className={styles.projectCard}>{children}</Box>;
+  return (
+    <div className="snap-start shrink-0 w-72 bg-surface-container-lowest rounded-2xl overflow-hidden shadow-ambient flex flex-col">
+      {children}
+    </div>
+  );
 };
+
 export default ProjectCard;

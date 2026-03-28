@@ -1,9 +1,7 @@
 "use client";
-import { Box, Container } from "@mui/material";
 import SelectCard from "./SelectCard";
 import somosBB from "@/lang/about-us.json";
 import { useLang } from "@/contexts/LangContext";
-import cardsStyles from "./SelectCard.module.css";
 import { useEffect, useState } from "react";
 import Section from "./Section";
 import { useRouter, usePathname } from "next/navigation";
@@ -41,8 +39,8 @@ const SomosBB = () => {
 
   return (
     <>
-      <Container>
-        <Box className={cardsStyles.cardsContainer}>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div className="grid grid-cols-2 gap-4">
           {content?.cards.map((card, index) => (
             <SelectCard
               key={index}
@@ -51,8 +49,8 @@ const SomosBB = () => {
               onCLick={onClick}
             />
           ))}
-        </Box>
-      </Container>
+        </div>
+      </div>
       <Section />
     </>
   );

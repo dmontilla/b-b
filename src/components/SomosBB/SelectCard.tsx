@@ -1,6 +1,5 @@
-import { Box } from "@mui/material";
-import styles from "./SelectCard.module.css";
-import { ExpandMore } from "@mui/icons-material";
+"use client";
+import { ChevronDown } from "lucide-react";
 import { usePathname } from "next/navigation";
 
 const SelectCard = ({
@@ -13,33 +12,45 @@ const SelectCard = ({
   onCLick: (section: "about-us" | "our-differential") => void;
 }) => {
   const pathname = usePathname();
+  const isAboutUs = section === "about-us";
+  const isActive = isAboutUs
+    ? pathname?.endsWith("/somos-bb/about-us")
+    : pathname?.endsWith("/somos-bb/our-differential");
+
   return (
-    <Box
-      className={
-        section === "about-us" ? styles.selectCard1 : styles.selectCard2
-      }
+    <div
+      className={`
+        relative overflow-hidden rounded-2xl p-10 cursor-pointer transition-all
+        flex flex-col justify-between gap-5 min-h-[140px] md:min-h-[200px]
+        ${isAboutUs
+          ? "bg-primary-container hover:opacity-90" +
+            (isActive ? " border-l-4 border-secondary-fixed" : "")
+          : "bg-surface-container-low hover:bg-surface-container text-primary" +
+            (isActive ? " border-l-4 border-secondary-fixed" : "")}
+      `}
       onClick={() => onCLick(section)}
     >
-      <h2 className={section === "about-us" ? styles.title1 : styles.title2}>
+      <h2
+        className={`font-headline text-xl font-bold relative z-10 ${
+          isAboutUs ? "text-white" : "text-primary"
+        }`}
+      >
         {title}
       </h2>
-      <Box sx={{ display: "flex", justifyContent: "end", width: "100%" }}>
-        <ExpandMore
-          sx={{
-            color: section === "about-us" ? "#082D5B" : "#C2ECDA",
-            width: "70px",
-            height: "70px",
-          }}
+
+      <div className="flex justify-end w-full">
+        <ChevronDown
+          className={`w-10 h-10 ${
+            isAboutUs ? "text-secondary-fixed" : "text-primary-container"
+          }`}
         />
-      </Box>
-      {section === "about-us" && pathname?.endsWith("/somos-bb/about-us") && (
-        <Box className={styles.aboutPseudoCard} />
+      </div>
+
+      {/* Bottom accent bar */}
+      {isActive && (
+        <span className="absolute bottom-0 left-0 right-0 h-1 bg-secondary-fixed" />
       )}
-      {section === "our-differential" &&
-        pathname?.endsWith("/somos-bb/our-differential") && (
-          <Box className={styles.diffPseudoCard} />
-        )}
-    </Box>
+    </div>
   );
 };
 

@@ -1,10 +1,8 @@
 "use client";
 import { useLang } from "@/contexts/LangContext";
-import { Button, Box, useTheme, useMediaQuery, Container } from "@mui/material";
-import styles from "./OurDifferential.module.css";
 import differential from "@/lang/our-differential.json";
 import { useState } from "react";
-import { ExpandMore } from "@mui/icons-material";
+import { ChevronDown, ExternalLink } from "lucide-react";
 import { CERTS } from "@/utils/home";
 import Image from "next/image";
 import Link from "next/link";
@@ -12,9 +10,6 @@ import Link from "next/link";
 const OurDifferential = () => {
   const lang = useLang();
   const content = differential[lang];
-
-  const theme = useTheme();
-  const isMobile = useMediaQuery(theme.breakpoints.down("md"));
 
   const [expandedCerts, setExpandedCerts] = useState<boolean[]>(
     Array(content.certifications.items.length).fill(false)
@@ -39,180 +34,180 @@ const OurDifferential = () => {
   const ImageSvg = ({ index }: { index: number }) => {
     const cert = CERTS[index];
     if (!cert) return null;
-
     const SvgComponent = cert.ImageSvg;
-    return <SvgComponent className={styles.certImage} />;
+    return (
+      <div className="w-16 h-16 flex items-center justify-center text-secondary">
+        <SvgComponent />
+      </div>
+    );
   };
 
   return (
-    <Box overflow={"hidden"}>
-      <Container className={styles.container}>
-        <Box className={styles.certsSection}>
-          <h4 className={styles.certsTitle}>{content.certifications.title}</h4>
-          <Box className={styles.certCards}>
+    <div className="overflow-hidden">
+      {/* Certifications Section */}
+      <section className="py-24 px-6 bg-surface">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-on-surface text-center mb-16">
+            {content.certifications.title}
+          </h2>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {content.certifications.items.map((item, index) => (
-              <Box
-                key={index}
-                display={"flex"}
-                flexDirection={"column"}
-                justifyContent={"space-between"}
-                alignItems={"center"}
-                gap={3}
-              >
-                <Box
-                  className={styles.certCard}
-                  position={"relative"}
-                  height={
-                    expandedCerts[index]
-                      ? "310px"
-                      : isMobile
-                      ? "256px"
-                      : "206px"
-                  }
-                >
-                  <Box
-                    className={styles.expandButton}
+              <div key={index} className="flex flex-col gap-4">
+                <div className="bg-surface-container-lowest rounded-2xl p-8 shadow-ambient flex flex-col items-center gap-4 text-center">
+                  <ImageSvg index={index} />
+                  <h3 className="font-headline text-lg font-bold text-on-surface">
+                    {item.title}
+                  </h3>
+                  <p className="text-on-surface-variant text-sm font-body">
+                    {item.subtitle}
+                  </p>
+
+                  {/* Expand/Collapse */}
+                  <button
+                    className="flex items-center gap-1 text-secondary font-semibold text-sm mt-2"
                     onClick={() => handleExpandClick(index)}
                   >
                     {expandedCerts[index] ? item.buttonMenos : item.buttonMas}
-                    <ExpandMore
-                      sx={{
-                        width: "30px !important",
-                        transform: expandedCerts[index]
-                          ? "rotate(180deg)"
-                          : "rotate(0deg)",
-                        transition: "transform 0.3s ease",
-                        color: "#91FFCB",
-                      }}
+                    <ChevronDown
+                      className={`w-5 h-5 transition-transform duration-300 text-secondary-fixed ${
+                        expandedCerts[index] ? "rotate-180" : ""
+                      }`}
                     />
-                  </Box>
-                  <ImageSvg index={index} />
-                  <h6 className={styles.certTitle}>{item.title}</h6>
-                  <p className={styles.certSubtitle}>{item.subtitle}</p>
-                  <p
-                    style={{
-                      display: expandedCerts[index] ? "block" : "none",
-                    }}
-                    className={styles.certContent}
-                  >
-                    {item.content}
-                  </p>
-                </Box>
+                  </button>
+
+                  {expandedCerts[index] && (
+                    <p className="bg-surface-container-low rounded-xl p-6 mt-2 text-on-surface-variant text-sm leading-relaxed w-full text-left">
+                      {item.content}
+                    </p>
+                  )}
+                </div>
+
                 <Link
                   href={item.file}
                   rel="noopener noreferrer nofollow"
                   target="_blank"
-                  className={styles.certButton}
+                  className="flex items-center justify-center gap-2 bg-secondary-fixed text-on-secondary-fixed font-bold text-sm py-3 px-6 rounded-xl hover:bg-secondary-fixed-dim transition-colors"
                 >
-                  <Button
-                    variant="contained"
-                    sx={{
-                      backgroundColor: "#b3f3d5",
-                      color: "#082D5B",
-                      fontWeight: "bolder" 
-                    }} 
-                  >
-                    {item.seeCert}
-                  </Button>
+                  {item.seeCert}
+                  <ExternalLink className="w-4 h-4" />
                 </Link>
-              </Box>
+              </div>
             ))}
-          </Box>
-        </Box>
+          </div>
+        </div>
+      </section>
 
-        <Box className={styles.infraestructureSection}>
-          <Box className={styles.infraPseudo} />
-          <Box className={styles.infraHeader}>
-            <h4 className={styles.infraTitle}>
-              {content.infrastructure.title}
-            </h4>
-          </Box>
+      {/* Infrastructure & Technology Section */}
+      <section className="bg-primary py-24 px-6">
+        <div className="max-w-6xl mx-auto">
+          <h2 className="font-headline text-3xl md:text-4xl font-bold text-white mb-16 text-center">
+            {content.infrastructure.title}
+          </h2>
 
-          <Box className={styles.infrastructureCards}>
+          {/* Infrastructure cards */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-12">
             {content.infrastructure.cards.map((card, index) => (
-              <Box
+              <div
                 key={index}
-                className={styles.infraCard}
-                position={"relative"}
-                maxHeight={
-                  expandedInfra[index] ? "440px" : isMobile ? "256px" : "220px"
-                }
+                className="bg-primary-container rounded-xl p-8 border-l-4 border-secondary-fixed pl-8"
               >
-                <Box
-                  className={styles.infraExpandButton}
+                <div className="flex items-start gap-4 mb-4">
+                  <div className="shrink-0">
+                    <Image
+                      src={index === 0 ? "/Disaster.webp" : "/Support.webp"}
+                      alt={card.title}
+                      width={56}
+                      height={56}
+                      className="rounded-lg"
+                    />
+                  </div>
+                  <div className="flex-1">
+                    <h3 className="font-headline text-lg font-bold text-white mb-2">
+                      {card.title}
+                    </h3>
+                    <p
+                      className={`text-on-primary-container text-sm font-body leading-relaxed ${
+                        expandedInfra[index] ? "" : "line-clamp-3"
+                      }`}
+                    >
+                      {card.text}
+                    </p>
+                  </div>
+                </div>
+                <button
+                  className="flex items-center gap-1 text-secondary-fixed font-semibold text-sm mt-2"
                   onClick={() => handleInfraExpandClick(index)}
                 >
                   {expandedInfra[index] ? card.buttonMenos : card.buttonMas}
-                  <ExpandMore
-                    sx={{
-                      width: "30px !important",
-                      transform: expandedInfra[index]
-                        ? "rotate(180deg)"
-                        : "rotate(0deg)",
-                      transition: "transform 0.3s ease",
-                      color: "#082D5B",
-                    }}
+                  <ChevronDown
+                    className={`w-5 h-5 transition-transform duration-300 ${
+                      expandedInfra[index] ? "rotate-180" : ""
+                    }`}
                   />
-                </Box>
-                <Image
-                  src={index === 0 ? "/Disaster.webp" : "/Support.webp"}
-                  alt={card.title}
-                  width={90}
-                  height={90}
-                />
-                <h6 className={styles.infraCardTitle}>{card.title}</h6>
-                <p className={styles.infraCardText}>{card.text}</p>
-              </Box>
+                </button>
+              </div>
             ))}
-          </Box>
-          <Box className={styles.subInfo}>
-            <Box className={styles.subInfoBox1Container}>
-              <Box className={styles.subInfoBox1}>
-                <p>{content.infrastructure.datacenters.title}</p>
-                <ul className={styles.list}>
+          </div>
+
+          {/* Datacenters + Systems */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="bg-primary-container rounded-xl p-6">
+              <div className="border-l-4 border-secondary-fixed pl-6">
+                <p className="font-headline font-bold text-white text-base mb-3">
+                  {content.infrastructure.datacenters.title}
+                </p>
+                <ul className="list-disc list-inside space-y-1">
                   {content.infrastructure.datacenters.items.map((dc, idx) => (
-                    <li key={idx}>{dc}</li>
+                    <li key={idx} className="text-secondary-fixed text-sm font-body">
+                      {dc}
+                    </li>
                   ))}
                 </ul>
-              </Box>
-            </Box>
-            <Box className={styles.subInfoBox2Container}>
-              <Box className={styles.subInfoBox2}>
-                <p>{content.infrastructure.systems.title}</p>
-                <ul className={styles.list}>
+              </div>
+            </div>
+
+            <div className="bg-primary-container rounded-xl p-6">
+              <div className="border-l-4 border-secondary-fixed pl-6">
+                <p className="font-headline font-bold text-white text-base mb-3">
+                  {content.infrastructure.systems.title}
+                </p>
+                <ul className="list-disc list-inside space-y-1">
                   {content.infrastructure.systems.items.map(
                     (sys: string, idx: number) => (
-                      <li key={idx}>{sys}</li>
+                      <li key={idx} className="text-secondary-fixed text-sm font-body">
+                        {sys}
+                      </li>
                     )
                   )}
                 </ul>
-              </Box>
-            </Box>
-          </Box>
-        </Box>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-        <Box className={styles.feedbackSection}>
-          <Box
-            display={"flex"}
-            flexDirection={"column"}
-            alignItems={"center"}
-            gap={2}
-          >
-            <h6>{content.feedback.title}</h6>
-            <p>{content.feedback.text}</p>
-          </Box>
+      {/* Compliance / Feedback Section */}
+      <section className="bg-surface-container-low py-24 px-6">
+        <div className="max-w-4xl mx-auto flex flex-col items-center gap-6 text-center">
+          <h2 className="font-headline text-2xl md:text-3xl font-bold text-on-surface">
+            {content.feedback.title}
+          </h2>
+          <p className="text-on-surface-variant font-body text-base leading-relaxed max-w-2xl">
+            {content.feedback.text}
+          </p>
           <Link
             href={content.feedback.link}
             target="_blank"
             rel="noopener noreferrer nofollow"
+            className="inline-flex items-center gap-2 bg-primary text-white font-bold font-body text-sm py-3 px-8 rounded-xl hover:bg-primary-container transition-colors"
           >
-            <Button variant="contained" className={styles.ctaButton}>
-              {content.feedback.button}
-            </Button>
+            {content.feedback.button}
+            <ExternalLink className="w-4 h-4" />
           </Link>
-        </Box>
-      </Container>
-    </Box>
+        </div>
+      </section>
+    </div>
   );
 };
 

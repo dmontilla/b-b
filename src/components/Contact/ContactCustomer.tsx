@@ -1,18 +1,21 @@
 "use client";
-import styles from "./ContactCustomer.module.css";
 import { useLang } from "@/contexts/LangContext";
 import Link from "next/link";
+import { Mail, Phone, Clock } from "lucide-react";
 
-const content: Record<string, {
-  badge: string;
-  title: string;
-  description: string;
-  howToTitle: string;
-  steps: string[];
-  emailLabel: string;
-  phoneLabel: string;
-  note: string;
-}> = {
+const content: Record<
+  string,
+  {
+    badge: string;
+    title: string;
+    description: string;
+    howToTitle: string;
+    steps: string[];
+    emailLabel: string;
+    phoneLabel: string;
+    note: string;
+  }
+> = {
   es: {
     badge: "Atención al Cliente",
     title: "Hablemos de tu operación",
@@ -69,46 +72,94 @@ const ContactCustomer = () => {
   const data = content[lang] ?? content.es;
 
   return (
-    <section className={styles.section}>
-      <div className={styles.inner}>
-        <div className={styles.topRow}>
-          <span className={styles.badge}>{data.badge}</span>
-          <h1 className={styles.title}>{data.title}</h1>
-          <p className={styles.description}>{data.description}</p>
+    <div className="min-h-screen bg-surface">
+      {/* Hero */}
+      <div className="bg-primary-container py-20 px-8">
+        <div className="max-w-4xl mx-auto">
+          <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-secondary-fixed bg-white/10 border border-secondary-fixed/30 rounded-full px-4 py-1.5 mb-6">
+            <span className="w-1.5 h-1.5 rounded-full bg-secondary-fixed shrink-0" />
+            {data.badge}
+          </span>
+          <h1 className="font-headline text-4xl md:text-5xl font-bold text-white mb-4">
+            {data.title}
+          </h1>
+          <p className="font-body text-on-primary-container text-lg max-w-2xl">
+            {data.description}
+          </p>
         </div>
+      </div>
 
-        <div className={styles.grid}>
-          <div className={styles.contactBlock}>
-            <div className={styles.contactItem}>
-              <span className={styles.contactLabel}>{data.emailLabel}</span>
-              <Link href={`mailto:${EMAIL}`} className={styles.contactValue}>
-                {EMAIL}
-              </Link>
+      {/* Main grid */}
+      <div className="max-w-4xl mx-auto px-8 py-16">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {/* Contact block */}
+          <div className="bg-surface-container-lowest rounded-2xl p-10 shadow-ambient flex flex-col gap-8">
+            {/* Email */}
+            <div className="flex items-start gap-4">
+              <Mail className="text-secondary-fixed mt-1 shrink-0" size={22} />
+              <div className="flex flex-col gap-1">
+                <span className="block text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+                  {data.emailLabel}
+                </span>
+                <Link
+                  href={`mailto:${EMAIL}`}
+                  className="font-headline font-bold text-lg text-on-surface hover:text-secondary-fixed transition-colors no-underline"
+                >
+                  {EMAIL}
+                </Link>
+              </div>
             </div>
-            <div className={styles.divider} />
-            <div className={styles.contactItem}>
-              <span className={styles.contactLabel}>{data.phoneLabel}</span>
-              <Link href={PHONE_HREF} className={styles.contactValue}>
-                {PHONE}
-              </Link>
+
+            <div className="h-px bg-surface-container" />
+
+            {/* Phone */}
+            <div className="flex items-start gap-4">
+              <Phone className="text-secondary-fixed mt-1 shrink-0" size={22} />
+              <div className="flex flex-col gap-1">
+                <span className="block text-xs font-bold uppercase tracking-wider text-on-surface-variant">
+                  {data.phoneLabel}
+                </span>
+                <Link
+                  href={PHONE_HREF}
+                  className="font-headline font-bold text-lg text-on-surface hover:text-secondary-fixed transition-colors no-underline"
+                >
+                  {PHONE}
+                </Link>
+              </div>
             </div>
-            <p className={styles.note}>{data.note}</p>
+
+            <div className="h-px bg-surface-container" />
+
+            {/* Hours note */}
+            <div className="flex items-start gap-4">
+              <Clock className="text-on-surface-variant mt-0.5 shrink-0" size={18} />
+              <p className="font-body text-on-surface-variant text-sm leading-relaxed">
+                {data.note}
+              </p>
+            </div>
           </div>
 
-          <div className={styles.stepsBlock}>
-            <h2 className={styles.stepsTitle}>{data.howToTitle}</h2>
-            <ol className={styles.stepsList}>
+          {/* Steps block */}
+          <div className="bg-primary-container rounded-2xl p-10 flex flex-col gap-8">
+            <h2 className="font-headline font-bold text-xl text-white">
+              {data.howToTitle}
+            </h2>
+            <ol className="flex flex-col gap-6 list-none p-0 m-0">
               {data.steps.map((step, i) => (
-                <li key={i} className={styles.stepItem}>
-                  <span className={styles.stepNumber}>{String(i + 1).padStart(2, "0")}</span>
-                  <span className={styles.stepText}>{step}</span>
+                <li key={i} className="flex items-start gap-4">
+                  <span className="font-headline font-bold text-2xl text-secondary-fixed shrink-0 min-w-[36px] pt-0.5">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <span className="font-body text-on-primary-container text-sm leading-relaxed">
+                    {step}
+                  </span>
                 </li>
               ))}
             </ol>
           </div>
         </div>
       </div>
-    </section>
+    </div>
   );
 };
 

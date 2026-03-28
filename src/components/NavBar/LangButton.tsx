@@ -1,22 +1,14 @@
 "use client";
-import { Box, Menu } from "@mui/material";
-import React from "react";
-import LanguageSharp from "../icons/LanguageSharp";
-import styles from "./NavBar.module.css";
+import React, { useState, useRef, useEffect } from "react";
+import { Globe } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const LangButton = () => {
-  const [anchorEl, setAnchorEl] = React.useState<null | HTMLElement>(null);
+  const [open, setOpen] = useState(false);
   const pathname = usePathname();
   const pathWithoutLang = pathname.replace(/^\/(es|en|por)/, "");
-
-  const closeMenu = () => {
-    setAnchorEl(null);
-  };
-  const handleMenu = (event: React.MouseEvent<HTMLElement | SVGSVGElement>) => {
-    setAnchorEl(event.currentTarget as HTMLElement);
-  };
+  const ref = useRef<HTMLDivElement>(null);
 
   const langs = [
     { code: "es", name: "ES" },
@@ -24,40 +16,44 @@ const LangButton = () => {
     { code: "por", name: "POR" },
   ];
 
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      if (ref.current && !ref.current.contains(e.target as Node)) {
+        setOpen(false);
+      }
+    };
+    document.addEventListener("mousedown", handleClickOutside);
+    return () => document.removeEventListener("mousedown", handleClickOutside);
+  }, []);
+
   return (
-    <React.Fragment>
-      <LanguageSharp
-        className={styles.languageSharp}
-        onClick={(e) => handleMenu(e)}
-      />
-      <Menu
-        anchorEl={anchorEl}
-        open={Boolean(anchorEl)}
-        onClose={() => {
-          closeMenu();
-        }}
-        anchorOrigin={{ vertical: "bottom", horizontal: "right" }}
-        transformOrigin={{ vertical: -10, horizontal: "right" }}
-        sx={{ zIndex: 100000 }}
+    <div ref={ref} className="relative">
+      <button
+        onClick={() => setOpen(!open)}
+        className="flex items-center gap-1 text-on-surface-variant hover:text-primary-container transition-colors p-2 rounded-full hover:bg-surface-container-low"
+        aria-label="Switch language"
       >
-        <Box className={styles.langMenu}>
-          {langs?.map((lang) => (
+        <Globe size={18} />
+      </button>
+
+      {open && (
+        <div className="absolute right-0 top-full mt-2 w-24 bg-white rounded-2xl shadow-float border border-outline-variant z-50 overflow-hidden">
+          {langs.map((lang) => (
             <Link
-              key={lang?.code}
-              href={`/${lang.code}/${pathWithoutLang}`}
+              key={lang.code}
+              href={`/${lang.code}${pathWithoutLang}`}
               onClick={() => {
-                // ✅ guardar idioma en sesión
                 sessionStorage.setItem("lang", lang.code);
-                closeMenu();
+                setOpen(false);
               }}
-              className={styles.langMenuItem}
+              className="block px-4 py-2 text-sm font-medium text-on-surface hover:bg-surface-container-low hover:text-primary-container transition-colors"
             >
-              {lang?.name}
+              {lang.name}
             </Link>
           ))}
-        </Box>
-      </Menu>
-    </React.Fragment>
+        </div>
+      )}
+    </div>
   );
 };
 

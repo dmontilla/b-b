@@ -1,8 +1,11 @@
-import { Box } from "@mui/material";
 import { ReactNode } from "react";
-import styles from "./Cards.module.css";
 
 const FeatureCard = ({ children }: { children: ReactNode }) => {
-  return <Box className={styles.featureCard}>{children}</Box>;
+  return (
+    <div className="grid grid-cols-2 md:grid-cols-4 gap-6 py-4 w-full">
+      {children}
+    </div>
+  );
 };
+
 export default FeatureCard;

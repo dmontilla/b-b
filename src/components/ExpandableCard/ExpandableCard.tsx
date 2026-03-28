@@ -1,11 +1,6 @@
-import {
-  Typography,
-  Accordion,
-  AccordionSummary,
-  AccordionDetails,
-} from "@mui/material";
-import ExpandMoreIcon from "@mui/icons-material/ExpandMore";
-import styles from "./ExpandableCard.module.css";
+"use client";
+import React from "react";
+import { ChevronDown } from "lucide-react";
 
 function slugOf(v: unknown) {
   return String(v ?? "")
@@ -42,54 +37,65 @@ const ExpandableCard: React.FC<{
   const headerId = `${baseId}-header`;
   const contentId = `${baseId}-content`;
 
+  const handleToggle = () => {
+    if (expanded) onClose?.();
+    else onOpen?.();
+  };
+
+  const cardBase = expanded
+    ? "bg-surface-container-low border-l-4 border-secondary-fixed rounded-2xl shadow-ambient"
+    : "bg-surface-container-lowest rounded-2xl shadow-ambient hover:shadow-float transition-shadow";
+
   return (
-    <Accordion
+    <div
       id={baseId}
-      expanded={expanded}
-      className={
-        (expanded ? styles.open : styles.expandableCard) +
-        (className && expanded ? ` ${className}` : "")
-      }
-      onChange={(_, isExpanded) => {
-        if (isExpanded) onOpen?.();
-        else onClose?.();
-      }}
-      sx={
+      className={`${cardBase} overflow-hidden w-full${className && expanded ? ` ${className}` : ""}`}
+      style={
         expanded && backgroundImage
           ? {
-              backgroundImage: `url(${backgroundImage}) !important`,
-              backgroundSize: "cover !important",
-              backgroundPosition: "100% 40% !important",
+              backgroundImage: `url(${backgroundImage})`,
+              backgroundSize: "cover",
+              backgroundPosition: "100% 40%",
             }
           : {}
       }
     >
-      <AccordionSummary
-        expandIcon={<ExpandMoreIcon />}
-        aria-controls={contentId}
+      {/* Summary / Header */}
+      <button
         id={headerId}
+        aria-controls={contentId}
+        aria-expanded={expanded}
+        onClick={handleToggle}
+        className="w-full flex items-center justify-between gap-4 px-6 py-5 text-left"
       >
         {hideTitleOnExpand && !expanded ? (
-          <Typography component="h3" className={styles.title}>
+          <h3 className="font-headline font-bold text-lg text-on-surface leading-snug">
             {title}
-          </Typography>
+          </h3>
         ) : (
           !hideTitleOnExpand && (
-            <Typography component="h3" className={styles.title}>
+            <h3 className="font-headline font-bold text-lg text-on-surface leading-snug">
               {title}
-            </Typography>
+            </h3>
           )
         )}
-      </AccordionSummary>
+        <ChevronDown
+          size={22}
+          className={`flex-shrink-0 text-on-surface-variant transition-transform duration-200 ${expanded ? "rotate-180 text-secondary" : ""}`}
+        />
+      </button>
 
-      <AccordionDetails
-        className={styles.details}
-        aria-labelledby={headerId}
-        id={contentId}
-      >
-        {children}
-      </AccordionDetails>
-    </Accordion>
+      {/* Details */}
+      {expanded && (
+        <div
+          id={contentId}
+          aria-labelledby={headerId}
+          className="px-6 pb-6 pt-0 flex flex-col gap-4 border-t border-outline-variant"
+        >
+          {children}
+        </div>
+      )}
+    </div>
   );
 };
 
