@@ -1,4 +1,4 @@
-"use client"; 
+"use client";
 import {
   IconButton,
   Typography,
@@ -28,52 +28,30 @@ const NavBar = () => {
 
   const [mobileOpen, setMobileOpen] = useState(false);
   const [anchorEl, setAnchorEl] = useState<null | HTMLElement>(null);
-  const [mobileAnchorEl, setMobileAnchorEl] = useState<null | HTMLElement>(
-    null
-  );
+  const [mobileAnchorEl, setMobileAnchorEl] = useState<null | HTMLElement>(null);
   const [expandedCard, setExpandedCard] = useState("");
 
-  const toggleExpand = (label: string) => {
-    setExpandedCard(label);
-  };
-
-  const toggleMobileMenu = () => {
-    setMobileOpen(!mobileOpen);
-  };
-
-  const handleMenu = (event: React.MouseEvent<HTMLElement>) => {
-    setAnchorEl(event.currentTarget);
-  };
-
-  const handleMobileMenu = (event: React.MouseEvent<HTMLElement>) => {
-    setMobileAnchorEl(event.currentTarget);
-  };
-
-  const closeMenu = () => {
-    setAnchorEl(null);
-  };
-
-  const closeMobileMenu = () => {
-    setMobileAnchorEl(null);
-  };
+  const toggleExpand = (label: string) => setExpandedCard(label);
+  const toggleMobileMenu = () => setMobileOpen(!mobileOpen);
+  const handleMenu = (event: React.MouseEvent<HTMLElement>) => setAnchorEl(event.currentTarget);
+  const handleMobileMenu = (event: React.MouseEvent<HTMLElement>) => setMobileAnchorEl(event.currentTarget);
+  const closeMenu = () => setAnchorEl(null);
+  const closeMobileMenu = () => setMobileAnchorEl(null);
 
   return (
-    <Box position="static" className={styles.navbar}>
-      <Box
-        sx={{ justifyContent: "space-between" }}
-        className={styles.container}
-      >
-       <Link href={`/${lang}`} aria-label="Ir al inicio">
-        <div className={styles.logoWrap}>
-          <Image
-            src="/LOGO_30_ANIV.webp"
-            alt="B&B Global 30 Años"
-            fill
-            priority
-            className={styles.logoImg}
-          />
-        </div>
-       </Link>
+    <Box className={styles.navbar}>
+      <Box className={styles.container}>
+        <Link href={`/${lang}`} aria-label="Ir al inicio">
+          <div className={styles.logoWrap}>
+            <Image
+              src="/LOGO_30_ANIV.webp"
+              alt="B&B Global 30 Años"
+              fill
+              priority
+              className={styles.logoImg}
+            />
+          </div>
+        </Link>
 
         {isMobile ? (
           <>
@@ -97,28 +75,20 @@ const NavBar = () => {
               <Box className={styles.mobileMenu}>
                 {menuItems?.map((item, idx) => (
                   <React.Fragment key={item.label}>
-                    <Box className={styles.optionContainer} key={item.label}>
-                      {item?.submenu && idx === menuItems.length - 1 && (
-                        <>
-                          {
-                            <Box
-                              onClick={() =>
-                                toggleExpand(
-                                  expandedCard === item.label ? "" : item.label
-                                )
-                              }
-                            >
-                              <motion.div
-                                animate={{
-                                  rotate: expandedCard === item.label ? 180 : 0,
-                                }}
-                                transition={{ duration: 0.3 }}
-                              >
-                                <ExpandMoreIcon width={14} height={7} />
-                              </motion.div>
-                            </Box>
+                    <Box className={styles.optionContainer}>
+                      {item?.submenu && (
+                        <Box
+                          onClick={() =>
+                            toggleExpand(expandedCard === item.label ? "" : item.label)
                           }
-                        </>
+                        >
+                          <motion.div
+                            animate={{ rotate: expandedCard === item.label ? 180 : 0 }}
+                            transition={{ duration: 0.3 }}
+                          >
+                            <ExpandMoreIcon width={14} height={7} />
+                          </motion.div>
+                        </Box>
                       )}
                       {item.link !== "" ? (
                         <Link
@@ -127,8 +97,11 @@ const NavBar = () => {
                             closeMobileMenu();
                             toggleMobileMenu();
                           }}
-                          key={item.label}
-                          className={styles.menuItem}
+                          className={
+                            item.link.includes("contactmail")
+                              ? styles.ctaButton
+                              : styles.menuItem
+                          }
                         >
                           {item.label}
                         </Link>
@@ -137,9 +110,7 @@ const NavBar = () => {
                           className={styles.menuItem}
                           onClick={(e: React.MouseEvent<HTMLDivElement>) => {
                             handleMenu(e);
-                            toggleExpand(
-                              expandedCard === item.label ? "" : item.label
-                            );
+                            toggleExpand(expandedCard === item.label ? "" : item.label);
                           }}
                         >
                           {item.label}
@@ -186,52 +157,41 @@ const NavBar = () => {
           <Box className={styles.desktopMenu}>
             {menuItems?.map((item, idx) => (
               <React.Fragment key={item.label}>
-                <Box key={item.label}>
+                <Box>
                   {item?.submenu ? (
                     <Link
                       href={item.link}
                       className={styles.menuItem}
-                      onMouseEnter={(
-                        e: React.MouseEvent<HTMLAnchorElement>
-                      ) => {
-                        toggleExpand(
-                          expandedCard === item.label ? "" : item.label
-                        );
+                      onMouseEnter={(e: React.MouseEvent<HTMLAnchorElement>) => {
+                        toggleExpand(expandedCard === item.label ? "" : item.label);
                         handleMenu(e);
                       }}
-                      style={{
-                        cursor: "pointer",
-                        zIndex: 99999,
-                        position: "relative",
-                      }}
+                      style={{ cursor: "pointer", zIndex: 99999, position: "relative" }}
                     >
                       {item.label}
                     </Link>
                   ) : (
                     <Link
                       href={`${item?.link}`}
-                      className={styles.menuItem}
-                      style={{
-                        cursor: "pointer",
-                        zIndex: 99999,
-                        position: "relative",
-                      }}
+                      className={
+                        item.link?.includes("contactmail")
+                          ? styles.ctaButton
+                          : styles.menuItem
+                      }
+                      style={{ cursor: "pointer", zIndex: 99999, position: "relative" }}
                     >
                       {item.label}
                     </Link>
                   )}
                 </Box>
-                {item?.submenu &&
-                expandedCard === item.label &&
-                idx === menuItems.length - 1 ? (
+
+                {item?.submenu && expandedCard === item.label && (
                   <Menu
                     anchorEl={anchorEl}
                     open={Boolean(anchorEl)}
                     onClose={() => {
                       closeMenu();
-                      setTimeout(() => {
-                        setExpandedCard("");
-                      }, 500);
+                      setTimeout(() => setExpandedCard(""), 500);
                     }}
                     anchorOrigin={{ vertical: "bottom", horizontal: "left" }}
                     transformOrigin={{ vertical: -20, horizontal: "left" }}
@@ -244,55 +204,24 @@ const NavBar = () => {
                             closeMenu();
                             setExpandedCard("");
                           }}
-                          target="_blank"
-                          rel="noopener noreferrer nofollow"
                           key={sub.label}
                           className={styles.subMenuItem}
+                          {...(idx === menuItems.length - 1
+                            ? { target: "_blank", rel: "noopener noreferrer nofollow" }
+                            : {})}
                         >
                           {sub.label}
                         </Link>
                       ))}
                     </Box>
                   </Menu>
-                ) : (
-                  item?.submenu &&
-                  expandedCard === item.label && (
-                    <Menu
-                      anchorEl={anchorEl}
-                      open={Boolean(anchorEl)}
-                      onClose={() => {
-                        closeMenu();
-                        setTimeout(() => {
-                          setExpandedCard("");
-                        }, 500);
-                      }}
-                      anchorOrigin={{ vertical: "bottom", horizontal: "left" }}
-                      transformOrigin={{ vertical: -20, horizontal: "left" }}
-                    >
-                      <Box className={styles.desktopSubMenu}>
-                        {item?.submenu?.map((sub) => (
-                          <Link
-                            href={`${sub.link}`}
-                            onClick={() => {
-                              closeMenu();
-                              setExpandedCard("");
-                            }}
-                            key={sub.label}
-                            className={styles.subMenuItem}
-                          >
-                            {sub.label}
-                          </Link>
-                        ))}
-                      </Box>
-                    </Menu>
-                  )
                 )}
               </React.Fragment>
             ))}
+            <LangButton />
           </Box>
         )}
       </Box>
-      {!isMobile && <LangButton />}
     </Box>
   );
 };

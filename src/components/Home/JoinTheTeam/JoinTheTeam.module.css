@@ -1,148 +1,114 @@
-.container {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center;
+.section {
+  padding: 80px 24px;
+  background-color: #f9fafb;
+}
+
+.inner {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+.ctaBlock {
+  background-color: #f97316;
+  border-radius: 40px;
+  padding: 80px 96px;
+  position: relative;
   overflow: hidden;
-}
-
-.image {
-  min-width: 55%;
-  max-width: 55%;
-  height: auto;
-  object-fit: cover;
-}
-
-.joinTheTeam {
   display: flex;
   flex-direction: column;
-  gap: 40px;
-  padding: 32px;
+  align-items: center;
+  text-align: center;
+}
+
+.decorCircle1 {
+  position: absolute;
+  top: -48px;
+  left: -48px;
+  width: 256px;
+  height: 256px;
+  background-color: #fb923c;
+  border-radius: 50%;
+  filter: blur(64px);
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.decorCircle2 {
+  position: absolute;
+  bottom: -48px;
+  right: -48px;
+  width: 256px;
+  height: 256px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  filter: blur(64px);
+  opacity: 0.2;
+  pointer-events: none;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  max-width: 48rem;
 }
 
 .title {
-  font-weight: 500;
-  font-size: 35px;
-  line-height: 54px;
-  color: var(--primary);
+  font-family: 'Cabinet Grotesk', 'Articulat CF Medium', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
 }
 
 .description {
-  font-weight: 400;
-  font-size: 20px;
-  line-height: 28px;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.85);
+  line-height: 1.65;
+  font-weight: 500;
 }
 
-.description a {
-  font-weight: 400;
-  font-size: 20px;
-  line-height: 28px;
-  text-decoration: underline;
-  text-decoration-style: solid;
-  text-decoration-thickness: 0%;
-  text-decoration-skip-ink: auto;
-  cursor: pointer;
-}
-
-.buttonContainer {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-}
-
-button.button {
-  font-family: "Articulat CF Medium";
-  width: 327px;
-  height: 52px;
-  gap: 20px;
-  padding-top: 15px;
-  padding-right: 50px;
-  padding-bottom: 15px;
-  padding-left: 50px;
-  border-radius: 11px;
+.emailLink {
+  color: #ffffff;
   font-weight: 700;
-  font-size: 18px;
-  line-height: 21px;
-  color: var(--primary);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
-.image,
-.joinTheTeam {
-  visibility: hidden;
-  opacity: 0;
+.ctaButton {
+  display: inline-block;
+  background-color: #ffffff;
+  color: #c2410c;
+  padding: 18px 48px;
+  border-radius: 16px;
+  font-weight: 700;
+  font-size: 1.05rem;
+  box-shadow: 0 25px 50px -12px rgba(194, 65, 12, 0.35);
+  transition: background-color 0.3s ease;
+  margin-top: 8px;
 }
 
-.fadeInLeft {
-  visibility: visible;
-  animation: fadeInLeft 1.5s forwards;
-}
-
-.fadeInRight {
-  visibility: visible;
-  animation: fadeInRight 1.5s forwards;
-}
-
-@keyframes fadeInLeft {
-  from {
-    opacity: 0;
-    transform: translateX(-100%);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
-}
-
-@keyframes fadeInRight {
-  from {
-    opacity: 0;
-    transform: translateX(100%);
-  }
-  to {
-    opacity: 1;
-    transform: none;
-  }
+.ctaButton:hover {
+  background-color: #f9fafb;
+  color: #c2410c;
 }
 
 @media (max-width: 900px) {
-  .container {
-    flex-direction: column;
+  .section {
+    padding: 40px 16px;
   }
 
-  .image {
-    min-width: 100%;
-    max-width: 100%;
-    height: auto;
+  .ctaBlock {
+    padding: 48px 28px;
+    border-radius: 24px;
   }
 
-  .joinTheTeam {
-    padding: 30px 20px;
-    gap: 20px;
-  }
-
-  .title {
-    font-weight: 500;
-    font-size: 35px;
-    line-height: 54px;
+  .ctaButton {
+    width: 100%;
     text-align: center;
-  }
-
-  .description {
-    font-weight: 400;
-    font-size: 20px;
-    line-height: 28px;
-    text-align: center;
-  }
-
-  button.button {
-    width: 342px;
-    height: 42px;
-    gap: 20px;
-    padding-top: 10px;
-    padding-right: 50px;
-    padding-bottom: 10px;
-    padding-left: 50px;
-    border-radius: 11px;
   }
 }

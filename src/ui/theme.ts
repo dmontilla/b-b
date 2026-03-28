@@ -15,32 +15,26 @@ const theme = createTheme({
       },
       styleOverrides: {
         root: ({ theme }) => ({
-          paddingTop: '40px',
-          paddingBottom: '40px',
           paddingLeft: '50px',
           paddingRight: '50px',
           width: '100%',
           [theme.breakpoints.down('md')]: {
             paddingLeft: '20px',
             paddingRight: '20px',
-            paddingTop: '30px',
-            paddingBottom: '30px',
           }
         }),
       },
     },
   },
   typography: {
-    fontFamily: [
-      'Articulat CF',
-    ].join(','),
+    fontFamily: ['Satoshi', 'Articulat CF', 'sans-serif'].join(','),
   },
   palette: {
     primary: {
-      main: '#012857',
+      main: '#0d9488',
     },
     secondary: {
-      main: '#B1DDCC',
+      main: '#f97316',
     },
   },
 });

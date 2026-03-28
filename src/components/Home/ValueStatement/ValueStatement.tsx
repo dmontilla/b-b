@@ -8,16 +8,17 @@ const ValueStatement = () => {
   const lang = useLang();
   const valueStatement = home[lang]?.valueStatement;
 
-  // ✅ Guard: si no hay contenido, no renderiza (evita el TypeError)
   if (!valueStatement || !valueStatement.content) return null;
 
   return (
-    <Box>
-      <Box className={styles.container}>
-        <p>{valueStatement.content}</p>
-        <BBGlobalLogoAlt width={230} height={43} />
-      </Box>
-    </Box>
+    <section className={styles.section}>
+      <div className={styles.inner}>
+        <p className={styles.quote}>"{valueStatement.content}"</p>
+        <Box className={styles.logoWrap}>
+          <BBGlobalLogoAlt width={200} height={38} />
+        </Box>
+      </div>
+    </section>
   );
 };
 

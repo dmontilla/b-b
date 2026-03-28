@@ -1,5 +1,16 @@
 {
   "es": {
+    "hero": {
+      "badge": "Operadores Económicos Autorizados",
+      "primaryCta": "Nuestros Servicios",
+      "secondaryCta": "Conócenos",
+      "stats": [
+        { "number": "30+", "label": "Años de Experiencia" },
+        { "number": "5", "label": "Países" },
+        { "number": "500+", "label": "Clientes Activos" },
+        { "number": "ISO", "label": "Certificados" }
+      ]
+    },
     "slides": [
       {
         "title": "<strong>Somos OEA Seguridad Categorizados por DGA.</strong>",
@@ -112,6 +123,17 @@
   },
 
   "en": {
+    "hero": {
+      "badge": "Authorized Economic Operators",
+      "primaryCta": "Our Services",
+      "secondaryCta": "About Us",
+      "stats": [
+        { "number": "30+", "label": "Years of Experience" },
+        { "number": "5", "label": "Countries" },
+        { "number": "500+", "label": "Active Clients" },
+        { "number": "ISO", "label": "Certified" }
+      ]
+    },
     "slides": [
       {
         "title": "<strong>We are certified as Authorized Economic Operator (AEO), Security Category, certified by Customs.</strong>",
@@ -224,6 +246,17 @@
   },
 
   "por": {
+    "hero": {
+      "badge": "Operadores Econômicos Autorizados",
+      "primaryCta": "Nossos Serviços",
+      "secondaryCta": "Conheça-nos",
+      "stats": [
+        { "number": "30+", "label": "Anos de Experiência" },
+        { "number": "5", "label": "Países" },
+        { "number": "500+", "label": "Clientes Ativos" },
+        { "number": "ISO", "label": "Certificados" }
+      ]
+    },
     "slides": [
       {
         "title": "<strong>Somos OEA Segurança, categorizados pela Aduana Argentina (DGA).</strong>",

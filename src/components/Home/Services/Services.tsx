@@ -1,58 +1,48 @@
-import { Box, Container } from "@mui/material";
 import styles from "./Services.module.css";
 import home from "@/lang/home.json";
-import RightArrow from "@/components/icons/RightArrow";
 import Link from "next/link";
 import { useLang } from "@/contexts/LangContext";
 
-/** Idiomas soportados */
 type LangKey = "es" | "en" | "por";
-
-/** Tipos mínimos para lo que usa esta vista */
 type ServiceLink = { title: string; link?: string };
 type HomeServices = {
   content?: { title?: string; exploreButton?: string };
   services?: ServiceLink[];
 };
 
-/** Helpers tipados (sin any) */
 const isObj = (x: unknown): x is Record<string, unknown> =>
   x !== null && typeof x === "object";
-
 const isLangKey = (x: unknown): x is LangKey =>
   x === "es" || x === "en" || x === "por";
 
-/** Acceso seguro a home[lang].services (o home[lang]) */
 const getHomeServices = (h: unknown, key: LangKey): HomeServices => {
   if (!isObj(h)) return {};
   const node = h[key as keyof typeof h] as unknown;
   if (!isObj(node)) return {};
-
-  // Algunos JSON traen { services: {...} }, otros directamente el objeto esperado
   const maybeServices = (node as Record<string, unknown>).services as unknown;
   if (isObj(maybeServices)) return maybeServices as HomeServices;
-
   return node as HomeServices;
 };
 
 const Services = () => {
-  // Normalizamos el idioma desde el contexto
   const langRaw = useLang();
   const lang: LangKey = isLangKey(langRaw) ? langRaw : "es";
-
-  // Leemos la sección de "services" del home.json de forma segura
   const hs: HomeServices = getHomeServices(home, lang);
 
-  // Fallbacks por idioma si faltan strings en el JSON
   const fallbackTitle: Record<LangKey, string> = {
-    es: "Servicios",
-    en: "Services",
-    por: "Serviços",
+    es: "Nuestros Servicios",
+    en: "Our Services",
+    por: "Nossos Serviços",
   };
   const fallbackExplore: Record<LangKey, string> = {
     es: "Explorar",
     en: "Explore",
     por: "Explorar",
+  };
+  const fallbackAll: Record<LangKey, string> = {
+    es: "Ver todos →",
+    en: "View all →",
+    por: "Ver todos →",
   };
 
   const title = hs.content?.title ?? fallbackTitle[lang];
@@ -60,21 +50,40 @@ const Services = () => {
   const list: ServiceLink[] = Array.isArray(hs.services) ? hs.services : [];
 
   return (
-    <Container className={styles.container}>
-      <h3 className={styles.title}>{title}</h3>
-
-      <Box className={styles.services}>
-        {list.map((service, index) => (
-          <Link href={service.link ?? "#"} key={index} className={styles.service}>
-            <p>{service.title}</p>
-            <span>
-              {exploreLabel}
-              <RightArrow />
-            </span>
+    <section className={styles.section}>
+      <div className={styles.inner}>
+        <div className={styles.header}>
+          <div className={styles.headerLeft}>
+            <span className={styles.sectionLabel}>B&B Global</span>
+            <h2 className={styles.title}>{title}</h2>
+          </div>
+          <Link href={`/${lang}/services`} className={styles.viewAll}>
+            {fallbackAll[lang]}
           </Link>
-        ))}
-      </Box>
-    </Container>
+        </div>
+
+        <div className={styles.serviceList}>
+          {list.map((service, index) => (
+            <Link
+              href={service.link ?? "#"}
+              key={index}
+              className={styles.serviceItem}
+            >
+              <div className={styles.serviceLeft}>
+                <span className={styles.serviceIndex}>
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+                <span className={styles.serviceName}>{service.title}</span>
+              </div>
+              <div className={styles.serviceRight}>
+                <span className={styles.serviceExplore}>{exploreLabel}</span>
+                <span className={styles.serviceArrow}>→</span>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </div>
+    </section>
   );
 };
 

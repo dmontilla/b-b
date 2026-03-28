@@ -1,9 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { Box, Button } from "@mui/material";
-import Image from "next/image";
-import styles from "./JoinTheTeam.module.css";
 import Link from "next/link";
+import styles from "./JoinTheTeam.module.css";
 import home from "@/lang/home.json";
 import { useLang } from "@/contexts/LangContext";
 
@@ -22,58 +20,43 @@ const JoinTheTeam = () => {
           observer.disconnect();
         }
       },
-      { threshold: 0.2 } // Trigger when 20% is visible
+      { threshold: 0.2 }
     );
-
-    if (containerRef.current) {
-      observer.observe(containerRef.current);
-    }
-
-    return () => {
-      observer.disconnect();
-    };
+    if (containerRef.current) observer.observe(containerRef.current);
+    return () => observer.disconnect();
   }, [hasAnimated]);
 
   return (
-    <Box className={styles.container} ref={containerRef}>
-      <Image
-        src="/TeamWork.webp"
-        alt="Team High Five"
-        width={1000}
-        height={1000}
-        className={`${styles.image} ${hasAnimated ? styles.fadeInLeft : ""}`}
-      />
-      <Box
-        className={`${styles.joinTheTeam} ${
-          hasAnimated ? styles.fadeInRight : ""
-        }`}
-      >
-        <Box>
-          <h2 className={styles.title}>{joinTheTeam.title}</h2>
-          <p className={styles.description}>
-            {joinTheTeam.content}
-            <Link href="mailto:empleos@bybglobalcorp.com">
-              {joinTheTeam.email}
-            </Link>
-          </p>
-        </Box>
-        <Box className={styles.buttonContainer}>
-          <Link
-            href="https://www.halaxia.com/empresa/bb-global"
-            target="_blank"
-            rel="noopener noreferrer nofollow"
-          >
-            <Button
-              variant="contained"
-              color="secondary"
-              className={styles.button}
+    <section className={styles.section}>
+      <div className={styles.inner} ref={containerRef}>
+        <div className={styles.ctaBlock}>
+          <div className={styles.decorCircle1} />
+          <div className={styles.decorCircle2} />
+          <div className={styles.content}>
+            <h2 className={styles.title}>{joinTheTeam?.title}</h2>
+            <p className={styles.description}>
+              {joinTheTeam?.content}
+              {joinTheTeam?.email && (
+                <Link
+                  href={`mailto:${joinTheTeam.email}`}
+                  className={styles.emailLink}
+                >
+                  {joinTheTeam.email}
+                </Link>
+              )}
+            </p>
+            <Link
+              href="https://www.halaxia.com/empresa/bb-global"
+              target="_blank"
+              rel="noopener noreferrer nofollow"
+              className={styles.ctaButton}
             >
-              {joinTheTeam.button}
-            </Button>
-          </Link>
-        </Box>
-      </Box>
-    </Box>
+              {joinTheTeam?.button ?? "¡Quiero saber más!"}
+            </Link>
+          </div>
+        </div>
+      </div>
+    </section>
   );
 };
 

@@ -2,63 +2,63 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  gap: 30px;
+  gap: 24px;
 }
 
 .selectCard1 {
   position: relative;
-  overflow: visible;
-  gap: 30px;
-  border-radius: 15px;
-  border-width: 3px;
+  overflow: hidden;
+  gap: 20px;
+  border-radius: 16px;
   padding: 40px;
-  background: radial-gradient(
-    50.08% 154.14% at 100% 3.72%,
-    #072c5a 0%,
-    #c2ecda 100%
-  );
-  height: 270px;
+  background: #111827;
+  height: 200px;
   width: 50%;
-  border: 3px solid #c2ecda;
-  box-shadow: 0px 4px 5px 0px #91ffcb33;
-  transition: all 0.3s ease;
+  border: 1.5px solid #374151;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
   cursor: pointer;
+}
+
+.selectCard1:hover {
+  border-color: #0d9488;
+  box-shadow: 0 4px 20px -4px rgba(13, 148, 136, 0.2);
 }
 
 .selectCard2 {
   position: relative;
-  overflow: visible;
-  gap: 30px;
-  border-radius: 15px;
-  border-width: 3px;
+  overflow: hidden;
+  gap: 20px;
+  border-radius: 16px;
   padding: 40px;
-  background: radial-gradient(
-    52.9% 145.92% at 2.24% 94.33%,
-    #c2ecda 0%,
-    #072c5a 100%
-  );
-  height: 270px;
+  background: #0d9488;
+  height: 200px;
   width: 50%;
-  border: 3px solid #c2ecda;
-  box-shadow: 0px 4px 5px 0px #91ffcb33;
+  border: 1.5px solid #0d9488;
   transition: all 0.3s ease;
   cursor: pointer;
 }
 
+.selectCard2:hover {
+  background: #0f766e;
+  box-shadow: 0 4px 24px -4px rgba(13, 148, 136, 0.3);
+}
+
 .title1 {
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 32px;
-  color: #072c5a;
+  font-family: 'Cabinet Grotesk', 'Articulat CF Medium', sans-serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+  line-height: 1.3;
+  color: #ffffff;
   transition: all 0.3s ease;
   position: relative;
   z-index: 2;
 }
 
 .title2 {
-  font-weight: 700;
-  font-size: 24px;
-  line-height: 32px;
+  font-family: 'Cabinet Grotesk', 'Articulat CF Medium', sans-serif;
+  font-weight: 800;
+  font-size: 1.25rem;
+  line-height: 1.3;
   color: #ffffff;
   transition: all 0.3s ease;
   position: relative;
@@ -67,51 +67,35 @@
 
 .aboutPseudoCard {
   position: absolute;
-  bottom: -100px;
-  left: -3px;
-  width: calc(100% + 6px);
-  height: 270px;
-  background: #c2ecda;
-  z-index: -10000;
-  animation: drop 1.1s ease forwards;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: #0d9488;
+  z-index: 1;
 }
 
 .diffPseudoCard {
   position: absolute;
-  bottom: -100px;
-  right: -2.9px;
-  width: calc(100% + 5.9px);
-  height: 270px;
-  background: #072c5a;
-  z-index: -1000;
-  animation: drop 1.1s ease forwards;
-}
-
-@keyframes drop {
-  from {
-    bottom: 0px;
-  }
-  to {
-    bottom: -100px;
-  }
+  bottom: 0;
+  right: 0;
+  width: 100%;
+  height: 4px;
+  background: #ffffff;
+  opacity: 0.3;
+  z-index: 1;
 }
 
 @media (max-width: 900px) {
   .cardsContainer {
-    gap: 10px;
+    gap: 12px;
   }
   .selectCard1 {
-    height: 170px;
-    padding: 40px 20px;
+    height: 140px;
+    padding: 24px 16px;
   }
   .selectCard2 {
-    height: 170px;
-    padding: 40px 20px;
-  }
-  .aboutPseudoCard {
-    animation: none;
-  }
-  .diffPseudoCard {
-    animation: none;
+    height: 140px;
+    padding: 24px 16px;
   }
 }

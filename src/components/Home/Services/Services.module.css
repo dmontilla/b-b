@@ -1,113 +1,156 @@
-.container {
-    background-color: var(--primary);
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
+.section {
+  background-color: #0f172a;
+  padding: 96px 0;
+}
+
+.inner {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 56px;
+  gap: 32px;
+}
+
+.headerLeft {
+  max-width: 36rem;
+}
+
+.sectionLabel {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: #4b5563;
+  margin-bottom: 12px;
 }
 
 .title {
-    font-weight: 700;
-    font-size: 42px;
-    line-height: 54px;
-    color: white;
+  font-family: 'Cabinet Grotesk', 'Articulat CF Medium', sans-serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 4vw, 3rem);
+  color: #ffffff;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
 }
 
-.services {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 30px;
-}
-
-.service {
-    position: relative;
-    overflow: hidden;
-    border: 1px solid #BBFFDF;
-    outline: none;
-    border-radius: 15px;
-    width: 300px;
-    padding: 40px;
-    height: 170px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 10px;
-    box-sizing: border-box;
-    transition: border-color 0.3s ease, box-shadow 0.3s ease, outline 0.3s ease;
-}
-
-/* Gradient background layer 1 (default) */
-.service::before,
-.service::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  z-index: 0;
-  transition: opacity 0.4s ease;
-  pointer-events: none;
-}
-
-.service::before {
-  background: radial-gradient(52.9% 145.92% at 2.24% 94.33%, rgba(187, 255, 223, 0.2) 0%, rgba(7, 44, 90, 0.2) 100%);
-  opacity: 1;
-}
-
-.service::after {
-  background: radial-gradient(52.9% 145.92% at 2.24% 94.33%, rgba(187, 255, 223, 0.7) 0%, rgba(7, 44, 90, 0.7) 100%);
-  opacity: 0;
-}
-
-.service:hover::before {
-  opacity: 0;
-}
-
-.service:hover::after {
-  opacity: 1;
-}
-
-.service:hover {
-  border-color: #BBFFDF;
-  outline: 1px solid #BBFFDF;
-  box-shadow: 0px 4px 5px 0px #91FFCB33;
-}
-
-.service > * {
-  position: relative;
-  z-index: 1;
-}
-
-.service p {
-  font-weight: 500;
-  font-size: 24px;
-  line-height: 32px;
-  text-align: center;
-  color: white;
-}
-
-.service span {
+.viewAll {
+  color: #2dd4bf;
   font-weight: 700;
-  font-size: 15px;
-  line-height: 21px;
-  color: #91FFCB;
+  font-size: 0.95rem;
+  border-bottom: 2px solid rgba(45, 212, 191, 0.3);
+  padding-bottom: 4px;
+  transition: border-color 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.viewAll:hover {
+  border-color: #2dd4bf;
+  color: #2dd4bf;
+}
+
+.serviceList {
   display: flex;
-  justify-content: end;
+  flex-direction: column;
+}
+
+.serviceItem {
+  display: flex;
   align-items: center;
-  gap: 10px;
+  justify-content: space-between;
+  padding: 28px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.serviceItem:last-child {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.serviceItem:hover .serviceName {
+  color: #2dd4bf;
+}
+
+.serviceItem:hover .serviceArrow {
+  transform: translateX(6px);
+  color: #2dd4bf;
+}
+
+.serviceLeft {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.serviceIndex {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #374151;
+  width: 28px;
+  flex-shrink: 0;
+  font-family: 'Cabinet Grotesk', monospace;
+}
+
+.serviceName {
+  font-family: 'Cabinet Grotesk', 'Articulat CF Medium', sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  transition: color 0.3s ease;
+  letter-spacing: -0.01em;
+}
+
+.serviceRight {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.serviceExplore {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: #4b5563;
+}
+
+.serviceArrow {
+  color: #4b5563;
+  font-size: 1.4rem;
+  transition: all 0.3s ease;
+  line-height: 1;
 }
 
 @media (max-width: 900px) {
-  .services {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 20px;
-    width: 100%;
+  .section {
+    padding: 64px 0;
   }
 
-  .service {
-    width: 100%;
-    height: 130px;
-    padding: 15px 40px;
+  .inner {
+    padding: 0 20px;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-bottom: 40px;
+  }
+
+  .serviceName {
+    font-size: 1rem;
+  }
+
+  .serviceExplore {
+    display: none;
   }
 }
